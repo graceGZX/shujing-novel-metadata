@@ -1,0 +1,2 @@
+# 将真实高清封面图放进这里，按 {book.id}.jpg / .png / .webp 命名（例如 cn_guimi_zhizhu.jpg）。
+# 运行 `python3 scripts/build.py` 时会自动裁切为 600x800 (3:4) WebP，并从图片像素中自动提取 dominantColor 与 accentColor。

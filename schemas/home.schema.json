@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.novel-metadata.local/home.schema.json",
+  "title": "HomePosterWall",
+  "description": "Published home.json contract consumed by iOS SwiftUI Poster Wall",
+  "type": "object",
+  "required": ["schemaVersion", "generatedAt", "cdnBaseUrl", "hero", "sections", "series"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "cdnBaseUrl": { "type": "string" },
+    "hero": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["bookId", "badge", "title", "tagline", "summary", "author", "categories", "status", "wordCount", "coverUrl", "dominantColor", "accentColor"],
+        "properties": {
+          "bookId": { "type": "string" },
+          "badge": { "type": "string" },
+          "title": { "type": "string" },
+          "tagline": { "type": "string" },
+          "summary": { "type": "string" },
+          "author": { "type": "string" },
+          "categories": { "type": "array", "items": { "type": "string" } },
+          "status": { "type": "string" },
+          "year": { "type": ["integer", "null"] },
+          "wordCount": { "type": "integer" },
+          "rating": { "type": ["number", "null"] },
+          "coverUrl": { "type": "string" },
+          "dominantColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "accentColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "layout", "items"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "layout": { "type": "string", "enum": ["poster_row", "ranked_row", "collection_row", "compact_grid"] },
+          "items": { "type": "array" }
+        }
+      }
+    },
+    "series": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "bookIds"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "bookIds": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

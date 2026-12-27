@@ -1,0 +1,115 @@
+{
+  "hero": [
+    {
+      "bookId": "cn_guimi_zhizhu",
+      "badge": "奇幻殿堂"
+    },
+    {
+      "bookId": "cn_daogui_yixian",
+      "badge": "中式诡异"
+    },
+    {
+      "bookId": "cn_fanren_xiuxian",
+      "badge": "凡人流开山"
+    },
+    {
+      "bookId": "cn_shiri_zhongyan",
+      "badge": "高能无限流"
+    },
+    {
+      "bookId": "cn_santi",
+      "badge": "科幻丰碑"
+    },
+    {
+      "bookId": "cn_qing_yunian",
+      "badge": "权谋经典"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hot_webnovels",
+      "title": "中文热门网文",
+      "subtitle": "全网高热度必读榜单",
+      "layout": "ranked_row",
+      "bookIds": [
+        "cn_guimi_zhizhu",
+        "cn_fanren_xiuxian",
+        "cn_daogui_yixian",
+        "cn_shiri_zhongyan",
+        "cn_dafeng_dagengren",
+        "cn_zhetian",
+        "cn_doupo_cangqiong",
+        "cn_chixin_xuntian",
+        "cn_qing_yunian",
+        "cn_xuezhong_handaoxing"
+      ]
+    },
+    {
+      "id": "series_collections",
+      "title": "系列宇宙合集",
+      "subtitle": "像追剧一样按顺序重温宏大世界观",
+      "layout": "collection_row",
+      "seriesIds": [
+        "series_lotm",
+        "series_fanren",
+        "series_zhetian",
+        "series_ergen"
+      ]
+    },
+    {
+      "id": "fantasy_xianxia",
+      "title": "玄幻与仙侠殿堂",
+      "subtitle": "证道长生，快意恩仇",
+      "layout": "poster_row",
+      "bookIds": [
+        "cn_fanren_xiuxian",
+        "cn_zhetian",
+        "cn_xianni",
+        "cn_wanmei_shijie",
+        "cn_chixin_xuntian",
+        "cn_yinian_yongheng",
+        "cn_fanren_xianjie",
+        "cn_shengxu"
+      ]
+    },
+    {
+      "id": "mystery_scifi",
+      "title": "诡秘、悬疑与科幻",
+      "subtitle": "脑洞、智斗与深邃世界观",
+      "layout": "poster_row",
+      "bookIds": [
+        "cn_guimi_zhizhu",
+        "cn_santi",
+        "cn_daogui_yixian",
+        "cn_shiri_zhongyan",
+        "cn_shenhai_yujin",
+        "cn_jingsong_leyuan",
+        "cn_lingjing_xingzhe",
+        "cn_suming_zhihuan"
+      ]
+    },
+    {
+      "id": "acg_gaming",
+      "title": "轻小说与热血群像",
+      "subtitle": "电竞、江湖与异世界成长",
+      "layout": "poster_row",
+      "bookIds": [
+        "cn_quanzhi_gaoshou",
+        "cn_xuezhong_handaoxing",
+        "cn_dafeng_dagengren",
+        "jp_wuzhi_zhuansheng",
+        "cn_qing_yunian"
+      ]
+    },
+    {
+      "id": "public_domain_direct",
+      "title": "公版经典 · 开箱直读",
+      "subtitle": "无需添加书源，内置合法公版即可体验阅读排版",
+      "layout": "poster_row",
+      "bookIds": [
+        "pd_hongloumeng",
+        "pd_liaozhai"
+      ]
+    }
+  ]
+}

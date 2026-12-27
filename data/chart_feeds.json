@@ -1,0 +1,22 @@
+{
+  "description": "Optional external RSS/Atom or JSON chart feeds for sync_charts.py (zero hardcoded pirated sources).",
+  "feeds": [
+    {
+      "name": "Example Custom JSON Chart (disabled by default)",
+      "enabled": false,
+      "type": "json",
+      "period": "daily",
+      "url": "https://example.com/my-chart.json",
+      "note": "Expected JSON array: [{title, author, categories, summary, rating, rank, heatLabel, coverUrl}]"
+    },
+    {
+      "name": "Example Self-Hosted RSSHub Chart (disabled by default)",
+      "enabled": false,
+      "type": "rss",
+      "period": "weekly",
+      "url": "https://your-rsshub.example.com/qidiantu/shouding",
+      "category": "玄幻",
+      "note": "Any standard RSS 2.0 / Atom feed returning ranked book titles."
+    }
+  ]
+}

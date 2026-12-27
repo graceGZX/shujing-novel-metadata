@@ -1,0 +1,26 @@
+[
+  {
+    "id": "series_lotm",
+    "name": "诡秘系列",
+    "description": "蒸汽朋克、克苏鲁与二十二条神之途径交织的宏大奇幻史诗。",
+    "author": "爱潜水的乌贼"
+  },
+  {
+    "id": "series_fanren",
+    "name": "凡人修仙系列",
+    "description": "以凡人资质步步为营、稳健登仙的凡人流开山宇宙。",
+    "author": "忘语"
+  },
+  {
+    "id": "series_zhetian",
+    "name": "遮天三部曲",
+    "description": "九龙拉棺启程，横跨乱古、荒古与末法时代的东方玄幻三部曲。",
+    "author": "辰东"
+  },
+  {
+    "id": "series_ergen",
+    "name": "耳根仙侠宇宙",
+    "description": "顺为凡，逆则仙，串联多个纪元与星海的经典东方仙侠谱系。",
+    "author": "耳根"
+  }
+]

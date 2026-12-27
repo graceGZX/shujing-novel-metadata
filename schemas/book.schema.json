@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.novel-metadata.local/book.schema.json",
+  "title": "BookMetadata",
+  "description": "Single book metadata entry for the Novel Poster Wall (metadata-only, no copyrighted body content).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "author",
+    "status",
+    "categories",
+    "summary",
+    "licenseType"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_\\-]{3,64}$",
+      "description": "Stable globally unique slug ID, e.g. cn_guimi_zhizhu"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": [],
+      "description": "Alternative titles or common filename variants used for local/server matching"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "language": {
+      "type": "string",
+      "default": "zh-Hans"
+    },
+    "licenseType": {
+      "type": "string",
+      "enum": ["metadata_only", "public_domain"],
+      "description": "metadata_only: discovery & scraping only; public_domain: legal direct reading allowed"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["completed", "ongoing", "hiatus"]
+    },
+    "wordCount": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Approximate character/word count"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 2100
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "rating": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "popularity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "description": "Normalized heat score for ranking"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 800
+    },
+    "tagline": {
+      "type": "string",
+      "maxLength": 80,
+      "description": "Short one-line hook shown on hero banner"
+    },
+    "seriesId": {
+      "type": ["string", "null"],
+      "description": "Optional reference to series.json"
+    },
+    "seriesOrder": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "publicDomainUrl": {
+      "type": ["string", "null"],
+      "description": "Direct legal EPUB/OPDS URL ONLY when licenseType == public_domain"
+    },
+    "coverStyle": {
+      "type": "object",
+      "description": "Optional fallback palette for procedural hardcover cover generation when raw_covers/{id} is absent",
+      "properties": {
+        "palette": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+        },
+        "motif": {
+          "type": "string",
+          "enum": ["classic", "mystic", "xianxia", "scifi", "urban", "minimal"]
+        }
+      }
+    },
+    "externalIds": {
+      "type": "object",
+      "additionalProperties": { "type": "string" },
+      "description": "Optional cross-references such as bangumi, openlibrary, douban, isbn"
+    }
+  }
+}
