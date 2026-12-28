@@ -283,6 +283,40 @@ public struct CatalogEntry: Codable, Identifiable, Sendable {
     public let accentColor: String
     public let summary: String
 
+    public init(
+        id: String,
+        title: String,
+        author: String,
+        searchKeys: [String] = [],
+        categories: [String] = [],
+        status: BookStatus = .completed,
+        wordCount: Int = 0,
+        year: Int? = nil,
+        rating: Double? = nil,
+        licenseType: LicenseType = .metadataOnly,
+        tagline: String = "",
+        coverUrl: String = "",
+        dominantColor: String = "#1C2738",
+        accentColor: String = "#D4AF6A",
+        summary: String = ""
+    ) {
+        self.id = id
+        self.title = title
+        self.author = author
+        self.searchKeys = searchKeys
+        self.categories = categories
+        self.status = status
+        self.wordCount = wordCount
+        self.year = year
+        self.rating = rating
+        self.licenseType = licenseType
+        self.tagline = tagline
+        self.coverUrl = coverUrl
+        self.dominantColor = dominantColor
+        self.accentColor = accentColor
+        self.summary = summary
+    }
+
     private enum CodingKeys: String, CodingKey {
         case id, title, author, searchKeys, categories, status, wordCount, year, rating, licenseType, tagline, coverUrl, dominantColor, accentColor, summary
     }

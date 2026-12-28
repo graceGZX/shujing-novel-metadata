@@ -22,5 +22,29 @@
     "name": "耳根仙侠宇宙",
     "description": "顺为凡，逆则仙，串联多个纪元与星海的经典东方仙侠谱系。",
     "author": "耳根"
+  },
+  {
+    "id": "series_harry_potter",
+    "name": "哈利·波特魔法世界",
+    "description": "从魔法石到死亡圣器，横跨霍格沃茨七年的奇幻成长史诗。",
+    "author": "J.K.罗琳"
+  },
+  {
+    "id": "series_asoiaf",
+    "name": "冰与火之歌 · 维斯特洛",
+    "description": "权力的游戏与坦格利安王朝《血与火》编年史，史诗奇幻天花板。",
+    "author": "乔治·R·R·马丁"
+  },
+  {
+    "id": "series_maboyong",
+    "name": "马伯庸见微历史系列",
+    "description": "以小人物视角切入大历史肌理，风趣而克制的古今职场众生相。",
+    "author": "马伯庸"
+  },
+  {
+    "id": "series_nobel_masters",
+    "name": "诺贝尔文学奖大师代表作",
+    "description": "马尔克斯、莫言、石黑一雄、加缪、韩江等诺奖得主的经典殿堂。",
+    "author": "诺贝尔文学奖得主"
   }
 ]

@@ -33,7 +33,14 @@ RAW_COVERS_DIR = ROOT / "raw_covers"
 CURATED_FILE = DATA_DIR / "books.json"
 SYNCED_OUT_FILE = DATA_DIR / "synced_books.json"
 RANK_HISTORY_FILE = DATA_DIR / "rank_history.json"
+LIVE_CHARTS_FILE = DATA_DIR / "live_charts.json"
+COVER_URLS_FILE = DATA_DIR / "cover_urls.json"
 FEEDS_CONFIG_FILE = DATA_DIR / "chart_feeds.json"
+
+WEREAD_UA = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+)
 
 HEADERS = {
     "User-Agent": "ShuJingNovelMetadataSync/2.0 (https://github.com/shujing-app/novel-metadata)",
@@ -67,6 +74,9 @@ PALETTE_BY_CATEGORY = {
     "游戏": ["#111C2E", "#1F4273", "#64C4FF"],
     "轻小说": ["#1E2923", "#3D5748", "#E9D29C"],
     "言情": ["#2B1822", "#5C2E45", "#F2A6C4"],
+    "国内出版": ["#2A1F18", "#523D2E", "#E6C17A"],
+    "海外出版": ["#172233", "#2D4263", "#93C5FD"],
+    "诺贝尔文学奖": ["#261B16", "#4F372C", "#F6C860"],
     "公版名著": ["#3A181B", "#6E2B30", "#E8C78E"],
 }
 
@@ -74,8 +84,271 @@ PALETTE_BY_CATEGORY = {
 def normalize_key(text: str) -> str:
     s = (text or "").strip().lower()
     s = re.sub(r"[\[\(（【].*?[\]\)）】]", "", s)
+    s = re.sub(r"(完整系列|全集|典藏版|修订版|精装版|珍藏版|全[一二三四五六七八九十0-9]+册|无删减)", "", s)
     s = re.sub(r"[《》\s\-_·•:：,，.。!！?？~～'\"`]+", "", s)
     return s
+
+
+def weread_hd_cover(url: str) -> str:
+    if url and "/s_" in url and ("myqcloud.com" in url or "weread.qq.com" in url):
+        return url.replace("/s_", "/t6_")
+    return url
+
+
+def infer_weread_categories(title: str, author: str, intro: str, raw_cat: str, board_slug: str) -> List[str]:
+    text = f"{title} {intro} {raw_cat}"
+    cats: List[str] = []
+    # Check foreign author tag like "[英]", "[美]", "[日]", "[法]", "[奥]", "[哥伦比亚]", "·"
+    is_foreign = bool(re.match(r"^\s*[\[【（(][^\]】）)]{1,6}[\]】）)]", author)) or ("·" in author and len(author) >= 4)
+    if is_foreign:
+        cats.append("海外出版")
+    elif board_slug in ("rising", "newbook", "all", "newrating_publish", "newrating_potential_publish", "300000"):
+        cats.append("国内出版")
+
+    rules = [
+        ("悬疑|推理|探案|法医|谋杀|凶案|刑侦|惊悚|诡异|无限流", "悬疑"),
+        ("科幻|星际|宇宙|赛博|末日|废土|三体|AI|人工智能", "科幻"),
+        ("仙侠|修仙|修真|飞升|剑道|金丹", "仙侠"),
+        ("玄幻|异界|斗气|诸天|武道|洪荒", "玄幻"),
+        ("魔法|霍格沃茨|巫师|奇幻|维斯特洛|巨龙|中土", "奇幻"),
+        ("历史|明朝|大明|大唐|大宋|三国|战国|秦|汉|清史|长征|朝堂|鬼谷子", "历史"),
+        ("电竞|网游|游戏|副本", "游戏"),
+        ("轻小说|二次元|转生", "轻小说"),
+        ("言情|甜宠|恋爱|王妃|宅斗|婚恋", "言情"),
+        ("都市|职场|现实|创业|打工|送快递|社会", "都市"),
+    ]
+    for pat, cat in rules:
+        if re.search(pat, text) and cat not in cats:
+            cats.append(cat)
+            if len(cats) >= 2:
+                break
+
+    if not cats:
+        cats.append("国内出版" if not is_foreign else "海外出版")
+    return cats[:2]
+
+
+def clean_weread_title(raw_title: str) -> str:
+    # Keep clean display title while stripping noisy promo suffixes like "（刘浩存、黄轩主演同名影视原著）"
+    t = (raw_title or "").strip()
+    t = re.sub(r"[（(][^）)]*(?:同名|影视|电视剧|电影|动画|网剧|主演|热播|原著)[^）)]*[）)]", "", t).strip()
+    return t or (raw_title or "").strip()
+
+
+# MARK: - Adapter 0: WeRead Public Unauthenticated Live Charts (飙升/新书/小说/总榜/神作口碑/热搜)
+
+def fetch_weread(now_iso: str) -> Dict[str, Any]:
+    """
+    Pulls WeRead's public unauthenticated web chart & category JSON endpoints.
+    Returns both discovered book entries (pure metadata + HD cover URLs, NEVER body text)
+    and exact live board rankings for build.py.
+    """
+    boards_spec = [
+        # (slug, label, use_rank_param, pages, is_rating_board)
+        ("rising", "微信读书飙升", True, 2, False),
+        ("general_novel_rising", "微信读书小说榜", True, 2, False),
+        ("hot_search", "微信读书热搜", True, 1, False),
+        ("newbook", "微信读书新书", True, 1, False),
+        ("all", "微信读书总榜", True, 2, False),
+        ("newrating_publish", "微信读书神作", True, 2, True),
+        ("newrating_potential_publish", "神作潜力榜", True, 2, True),
+        ("100000", "微信读书精品小说", False, 1, False),
+        ("300000", "微信读书文学", False, 1, False),
+    ]
+
+    curated: List[Dict[str, Any]] = json.loads(CURATED_FILE.read_text(encoding="utf-8"))
+    curated_by_norm: Dict[str, str] = {}
+    for b in curated:
+        curated_by_norm[normalize_key(b["title"])] = b["id"]
+        for al in b.get("aliases", []):
+            nk = normalize_key(al)
+            if nk:
+                curated_by_norm[nk] = b["id"]
+
+    books_by_id: Dict[str, Dict[str, Any]] = {}
+    board_rankings: Dict[str, List[Dict[str, Any]]] = {}
+    discovered_covers: Dict[str, str] = {}
+
+    magazine_re = re.compile(r"(202\d年第?\d+期|周刊|期刊|杂志|月刊|半月刊|合订本)")
+
+    for slug, label, use_rank, pages, is_rating_board in boards_spec:
+        ranked_refs: List[Dict[str, Any]] = []
+        seen_in_board = set()
+
+        for page_idx in range(pages):
+            max_idx = page_idx * 20
+            params = {"maxIndex": max_idx}
+            if use_rank:
+                params["rank"] = 1
+            url = f"https://weread.qq.com/web/bookListInCategory/{slug}"
+            try:
+                resp = requests.get(
+                    url,
+                    params=params,
+                    headers={"User-Agent": WEREAD_UA, "Accept": "application/json"},
+                    timeout=18,
+                )
+                resp.raise_for_status()
+                payload = resp.json()
+            except Exception as exc:
+                print(f"[WeRead:{slug}] page {page_idx} skipped: {exc}")
+                break
+
+            items = payload.get("books") or []
+            if not items:
+                break
+
+            for raw_item in items:
+                bi = raw_item.get("bookInfo") or {}
+                raw_title = (bi.get("title") or "").strip()
+                wr_bid = str(bi.get("bookId") or "").strip()
+                if not raw_title or not wr_bid:
+                    continue
+                # Skip periodic magazines & journals so novel/book wall stays pure
+                if magazine_re.search(raw_title):
+                    continue
+
+                display_title = clean_weread_title(raw_title)
+                author = (bi.get("author") or "佚名").strip()
+                author = re.sub(r"\s+著$", "", author).strip() or "佚名"
+                nk = normalize_key(display_title) or normalize_key(raw_title)
+                if not nk:
+                    continue
+
+                matched_curated_id = curated_by_norm.get(nk)
+                canonical_id = matched_curated_id or f"wr_{wr_bid}"
+                if canonical_id in seen_in_board:
+                    continue
+                seen_in_board.add(canonical_id)
+
+                rank_pos = len(ranked_refs) + 1
+                new_rating_raw = int(bi.get("newRating") or 0)
+                rating_val = round(min(9.9, max(6.5, new_rating_raw / 100.0)), 1) if new_rating_raw >= 500 else 8.5
+                praise_pct = min(99, max(75, int(round(new_rating_raw / 10.0)))) if new_rating_raw >= 500 else int(round(rating_val * 10))
+                reading_cnt = int(raw_item.get("readingCount") or 0)
+                cover_raw = (bi.get("cover") or "").strip()
+                cover_hd = weread_hd_cover(cover_raw)
+                if cover_hd.startswith("http"):
+                    discovered_covers[canonical_id] = cover_hd
+
+                if is_rating_board:
+                    heat_label = f"口碑 {praise_pct}%好评 · ★{rating_val:.1f}"
+                elif reading_cnt >= 10000:
+                    heat_label = f"{reading_cnt / 10000:.1f}万人在读"
+                elif reading_cnt > 0:
+                    heat_label = f"{reading_cnt}人在读"
+                else:
+                    heat_label = f"{label} #{rank_pos}"
+
+                ranked_refs.append(
+                    {
+                        "bookId": canonical_id,
+                        "rank": rank_pos,
+                        "rating": rating_val,
+                        "praisePct": praise_pct,
+                        "readingCount": reading_cnt,
+                        "heatLabel": heat_label,
+                        "sourceTag": label,
+                    }
+                )
+
+                # If not already in curated books.json, build/update a clean synced book entry
+                if not matched_curated_id:
+                    intro = (bi.get("intro") or "").strip()
+                    if len(intro) > 240:
+                        intro = intro[:238] + "…"
+                    cats = infer_weread_categories(display_title, author, intro, bi.get("category") or "", slug)
+                    first_line = next(
+                        (ln.strip() for ln in intro.replace("\r\n", "\n").split("\n") if len(ln.strip()) >= 8),
+                        f"{label}上榜好书（★{rating_val:.1f}）",
+                    )
+                    if len(first_line) > 38:
+                        first_line = first_line[:36] + "…"
+
+                    pop_score = max(810, 985 - rank_pos * 4 + (15 if slug in ("rising", "all", "newrating_publish") else 0))
+                    pub_time = str(bi.get("publishTime") or "")
+                    year = int(pub_time[:4]) if len(pub_time) >= 4 and pub_time[:4].isdigit() else None
+                    finished = bi.get("finished")
+                    status = "ongoing" if finished == 0 else "completed"
+
+                    if canonical_id in books_by_id:
+                        existing_b = books_by_id[canonical_id]
+                        existing_b["popularity"] = max(existing_b["popularity"], pop_score)
+                        existing_b["rating"] = max(existing_b.get("rating") or 0, rating_val)
+                        for c in cats:
+                            if c not in existing_b["categories"]:
+                                existing_b["categories"].append(c)
+                        sig = existing_b.setdefault("chartSignals", {})
+                        if slug in ("rising", "general_novel_rising", "hot_search"):
+                            sig["daily"] = max(sig.get("daily", 0), pop_score + 20)
+                        if slug in ("newbook", "general_novel_rising", "hot_search"):
+                            sig["weekly"] = max(sig.get("weekly", 0), pop_score + 16)
+                        if slug in ("all", "newrating_publish"):
+                            sig["monthly"] = max(sig.get("monthly", 0), pop_score + 18)
+                    else:
+                        books_by_id[canonical_id] = {
+                            "id": canonical_id,
+                            "title": display_title,
+                            "aliases": [raw_title] if raw_title != display_title else [],
+                            "author": author,
+                            "language": "zh-Hans",
+                            "licenseType": "metadata_only",
+                            "status": status,
+                            "wordCount": int(bi.get("wordCount") or 350000),
+                            "year": year,
+                            "categories": cats,
+                            "tags": list(dict.fromkeys(cats + [label])),
+                            "rating": rating_val,
+                            "popularity": pop_score,
+                            "chartSignals": {
+                                "daily": pop_score + (22 if slug in ("rising", "general_novel_rising", "hot_search") else 0),
+                                "weekly": pop_score + (18 if slug in ("newbook", "hot_search", "newrating_publish") else 4),
+                                "monthly": pop_score + (20 if slug in ("all", "newrating_publish") else 0),
+                                "heatLabel": heat_label,
+                                "sourceTag": label,
+                            },
+                            "tagline": first_line,
+                            "summary": intro or f"登上{label}的热门好书《{display_title}》（作者：{author}）。",
+                            "seriesId": None,
+                            "seriesOrder": None,
+                            "externalIds": {"weread": wr_bid},
+                            "coverStyle": {
+                                "palette": PALETTE_BY_CATEGORY.get(cats[0], PALETTE_BY_CATEGORY["国内出版"]),
+                                "motif": "classic",
+                            },
+                        }
+
+        board_rankings[slug] = ranked_refs[:35]
+        print(f"[WeRead:{slug}] synced {len(ranked_refs)} ranked items ({label})")
+
+    # Persist real HD WeRead covers directly into data/cover_urls.json (incremental, preserves existing verified entries)
+    existing_covers: Dict[str, Any] = {}
+    if COVER_URLS_FILE.exists():
+        try:
+            existing_covers = json.loads(COVER_URLS_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            existing_covers = {}
+    added_cov = 0
+    for cid, curl in discovered_covers.items():
+        if cid not in existing_covers:
+            existing_covers[cid] = {"url": curl, "source": "weread", "verifiedAt": now_iso}
+            added_cov += 1
+    if added_cov > 0:
+        COVER_URLS_FILE.write_text(
+            json.dumps(dict(sorted(existing_covers.items())), ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        print(f"[WeRead] added {added_cov} direct HD cover URLs -> {COVER_URLS_FILE}")
+
+    # Persist exact live WeRead rankings for build.py to consume directly
+    live_payload = {
+        "updatedAt": now_iso,
+        "provider": "weread_public_web",
+        "boards": board_rankings,
+    }
+    LIVE_CHARTS_FILE.write_text(json.dumps(live_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    return {"books": list(books_by_id.values()), "boards": board_rankings}
 
 
 def slug_for(prefix: str, key: str) -> str:
@@ -584,8 +857,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Incremental rolling sync for novel metadata & charts.")
     parser.add_argument(
         "--sources",
-        default="bangumi,gutendex,feeds",
-        help="Comma-separated adapters: bangumi, gutendex, openlibrary, feeds",
+        default="weread,bangumi,gutendex,feeds",
+        help="Comma-separated adapters: weread, bangumi, gutendex, openlibrary, feeds",
     )
     parser.add_argument("--limit", type=int, default=24, help="Max items per adapter")
     parser.add_argument("--download-covers", action="store_true", help="Download real covers into raw_covers/")
@@ -596,6 +869,9 @@ def main() -> None:
     selected = {s.strip().lower() for s in args.sources.split(",") if s.strip()}
     collected: List[Dict[str, Any]] = []
 
+    if "weread" in selected:
+        wr_res = fetch_weread(now_iso=now_iso)
+        collected.extend(wr_res["books"])
     if "bangumi" in selected:
         collected.extend(fetch_bangumi(limit=args.limit, download_covers=args.download_covers))
     if "gutendex" in selected:
