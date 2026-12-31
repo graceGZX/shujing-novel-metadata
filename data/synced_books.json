@@ -1,51 +1,5 @@
 [
   {
-    "id": "wr_3300112446",
-    "title": "消失的父亲【家暴反抗】",
-    "aliases": [],
-    "author": "纪静蓉",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2024,
-    "categories": [
-      "国内出版",
-      "悬疑"
-    ],
-    "tags": [
-      "国内出版",
-      "悬疑",
-      "微信读书神作"
-    ],
-    "rating": 9.0,
-    "popularity": 996,
-    "chartSignals": {
-      "daily": 866,
-      "weekly": 848,
-      "monthly": 844,
-      "heatLabel": "264人在读",
-      "sourceTag": "微信读书飙升"
-    },
-    "tagline": "【家暴+女性成长+绝地反击】一部让人震颤的家暴反杀小说！十八年的秘密家暴…",
-    "summary": "【家暴+女性成长+绝地反击】一部让人震颤的家暴反杀小说！十八年的秘密家暴，女儿置死地而后生的绝地反击！有时候，家不是温暖的港湾，而是惊悚的地狱，这本书告诫所有女性：遇到家暴不要哭泣，要反击！\n小镇中学语文老师雅妍，拥有女神的容貌和气质，但私下却长期遭受丈夫荣华的家暴，一次次从轻微到严重，这对她造成了不可逆转的身心伤害，更让女儿楚然痛苦不堪。丈夫荣华通过各种手段和威胁牢牢掌控着雅妍，从此家再也不是港湾，而是拼了命也逃不出的深渊！可就在磅礴大雨的那天，突然一切都悄悄改变了...",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300112446"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T02:23:46Z"
-  },
-  {
     "id": "wr_3300035882",
     "title": "鬼谷子纵横术口诀",
     "aliases": [],
@@ -67,9 +21,9 @@
     "rating": 9.0,
     "popularity": 996,
     "chartSignals": {
-      "daily": 996,
-      "weekly": 1014,
-      "monthly": 1016,
+      "daily": 976,
+      "weekly": 994,
+      "monthly": 996,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -89,7 +43,53 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300112446",
+    "title": "消失的父亲【家暴反抗】",
+    "aliases": [],
+    "author": "纪静蓉",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "国内出版",
+      "悬疑"
+    ],
+    "tags": [
+      "国内出版",
+      "悬疑",
+      "微信读书神作"
+    ],
+    "rating": 9.0,
+    "popularity": 996,
+    "chartSignals": {
+      "daily": 996,
+      "weekly": 1014,
+      "monthly": 1016,
+      "heatLabel": "口碑 90%好评 · ★9.0",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "【家暴+女性成长+绝地反击】一部让人震颤的家暴反杀小说！十八年的秘密家暴…",
+    "summary": "【家暴+女性成长+绝地反击】一部让人震颤的家暴反杀小说！十八年的秘密家暴，女儿置死地而后生的绝地反击！有时候，家不是温暖的港湾，而是惊悚的地狱，这本书告诫所有女性：遇到家暴不要哭泣，要反击！\n小镇中学语文老师雅妍，拥有女神的容貌和气质，但私下却长期遭受丈夫荣华的家暴，一次次从轻微到严重，这对她造成了不可逆转的身心伤害，更让女儿楚然痛苦不堪。丈夫荣华通过各种手段和威胁牢牢掌控着雅妍，从此家再也不是港湾，而是拼了命也逃不出的深渊！可就在磅礴大雨的那天，突然一切都悄悄改变了...",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300112446"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244853",
@@ -116,7 +116,7 @@
       "daily": 1018,
       "weekly": 1000,
       "monthly": 996,
-      "heatLabel": "8119人在读",
+      "heatLabel": "8269人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "加班到深夜、房租扣完所剩无几、晋升无望又不敢辞职？让你动弹不得的，可能不…",
@@ -135,7 +135,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_42726129",
@@ -161,8 +161,8 @@
     "chartSignals": {
       "daily": 946,
       "weekly": 928,
-      "monthly": 1006,
-      "heatLabel": "641人在读",
+      "monthly": 986,
+      "heatLabel": "613人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "《股票大作手回忆录丁（圣元注疏版）》原著由埃德温·勒菲弗对华尔街股票交易…",
@@ -181,7 +181,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_26385887",
@@ -206,7 +206,7 @@
       "daily": 1014,
       "weekly": 996,
       "monthly": 992,
-      "heatLabel": "1884人在读",
+      "heatLabel": "1927人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "简媜的首部作品，以清纯的少女心怀叙说大学校园里外的人生幻化，笔触自然且富…",
@@ -225,7 +225,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-29T17:44:00Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300096028",
@@ -249,9 +249,9 @@
     "rating": 9.0,
     "popularity": 992,
     "chartSignals": {
-      "daily": 972,
-      "weekly": 990,
-      "monthly": 992,
+      "daily": 952,
+      "weekly": 970,
+      "monthly": 972,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -271,7 +271,51 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300119643",
+    "title": "进击的学霸：全三册",
+    "aliases": [],
+    "author": "叶修",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "神作潜力榜"
+    ],
+    "rating": 9.1,
+    "popularity": 992,
+    "chartSignals": {
+      "daily": 992,
+      "weekly": 1010,
+      "monthly": 1012,
+      "heatLabel": "口碑 91%好评 · ★9.1",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "本书是高中生学习策略类小说，讲述了一群高中生在学习中遇到各种学习困境、心…",
+    "summary": "本书是高中生学习策略类小说，讲述了一群高中生在学习中遇到各种学习困境、心智困境，并最终突破困境，获得心灵成长的故事。\n修远中考失利，带着巨大的失落和不甘，来到一所二流高中的实验班。新高一，新环境，修远却还沉浸在自己是高手、能轻松应对高中学习的幻想中，逃避高强度学习，故意嬉皮笑脸麻痹自己，结果成绩不断退步，最终竟被踢出实验班！班级里其他同学也面临着各自的问题——难题不会做，不适应高中生活，同学关系矛盾，原生家庭障碍，以及对人生和命运的迷茫……\n小说极度写实，充分还原了当代高…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300119643"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300222923",
@@ -295,9 +339,9 @@
     "rating": 9.0,
     "popularity": 992,
     "chartSignals": {
-      "daily": 992,
-      "weekly": 1010,
-      "monthly": 1012,
+      "daily": 972,
+      "weekly": 990,
+      "monthly": 992,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -317,7 +361,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_39582060",
@@ -341,9 +385,9 @@
     "rating": 9.0,
     "popularity": 992,
     "chartSignals": {
-      "daily": 984,
-      "weekly": 1002,
-      "monthly": 1004,
+      "daily": 964,
+      "weekly": 982,
+      "monthly": 984,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -363,7 +407,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300194320",
@@ -389,8 +433,8 @@
     "chartSignals": {
       "daily": 958,
       "weekly": 940,
-      "monthly": 998,
-      "heatLabel": "446人在读",
+      "monthly": 978,
+      "heatLabel": "452人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "【群像朝堂×白切黑×“废柴”龙子×爱谋交织】",
@@ -409,7 +453,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300198280",
@@ -436,7 +480,7 @@
       "daily": 978,
       "weekly": 960,
       "monthly": 956,
-      "heatLabel": "1130人在读",
+      "heatLabel": "1080人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "【婚姻情感+年代+欲望】（已完结）雨先落下，然后才是命运。宋天青的人生被…",
@@ -455,7 +499,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245568",
@@ -476,13 +520,13 @@
       "都市",
       "微信读书飙升"
     ],
-    "rating": 8.8,
+    "rating": 8.9,
     "popularity": 988,
     "chartSignals": {
       "daily": 994,
       "weekly": 993,
       "monthly": 972,
-      "heatLabel": "3411人在读",
+      "heatLabel": "3515人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "继“来处三部曲”（《皮囊》《命运》《草民》）后，蔡崇达全新小说，写给被时…",
@@ -501,7 +545,51 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_35681679",
+    "title": "推开红酒的门",
+    "aliases": [],
+    "author": "王胜寒",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2020,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书神作"
+    ],
+    "rating": 9.1,
+    "popularity": 988,
+    "chartSignals": {
+      "daily": 988,
+      "weekly": 1006,
+      "monthly": 1008,
+      "heatLabel": "口碑 91%好评 · ★9.1",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "葡萄酒的世界很有趣，但是初学者往往遇上麻烦：在餐厅，看着酒单上密密麻麻的…",
+    "summary": "葡萄酒的世界很有趣，但是初学者往往遇上麻烦：在餐厅，看着酒单上密密麻麻的字一脸懵；面对货架上琳琅满目的酒款，不知道哪瓶适合自己；和别人谈论某款酒时，对自己的判断特别不自信；了解过一些品种和产区知识，真正喝起某瓶酒时却对不上号；想从事萄酒相关行业，但不知纷繁复杂的知识如何理出头绪……这是一本能帮你少走弯路的葡萄酒入门书。醉鹅娘在长期的葡萄酒学习和教学实践过程中，从中国人学习葡萄酒的实用场景和常见误区出发，构建了一套完整的金字塔攀爬学习体系。以通俗易懂的方式，把看似深奥的理论…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "35681679"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-31T02:07:37Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_39127086",
@@ -525,9 +613,9 @@
     "rating": 9.0,
     "popularity": 988,
     "chartSignals": {
-      "daily": 968,
-      "weekly": 986,
-      "monthly": 988,
+      "daily": 948,
+      "weekly": 966,
+      "monthly": 968,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -547,7 +635,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300221450",
@@ -612,13 +700,13 @@
       "国内出版",
       "微信读书飙升"
     ],
-    "rating": 8.6,
+    "rating": 8.4,
     "popularity": 984,
     "chartSignals": {
       "daily": 986,
       "weekly": 968,
       "monthly": 964,
-      "heatLabel": "662人在读",
+      "heatLabel": "658人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "一个少女的特殊命运，一个北京家庭的特殊婚姻和别样亲情。美顺和长生一家的故…",
@@ -637,7 +725,53 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300007167",
+    "title": "一生的读书计划",
+    "aliases": [],
+    "author": "克利夫顿•费迪曼",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2002,
+    "categories": [
+      "国内出版",
+      "历史"
+    ],
+    "tags": [
+      "国内出版",
+      "历史",
+      "微信读书神作"
+    ],
+    "rating": 9.0,
+    "popularity": 984,
+    "chartSignals": {
+      "daily": 984,
+      "weekly": 1002,
+      "monthly": 1004,
+      "heatLabel": "口碑 90%好评 · ★9.0",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "本书为18岁到80岁的读书人推荐的一份规模宏大的读书计划，这个读书计划内…",
+    "summary": "本书为18岁到80岁的读书人推荐的一份规模宏大的读书计划，这个读书计划内有举世公认的欧美思想家与文学家的100册杰作，内容包括始于荷马，迄于现代的戏剧、诗歌、小说、散文、历史、传记、自传等。 本书采取与读者作简短对话的形式，每次只用五百到一千字勾勒作品或作者的轮廓，诱引读者读他所介绍的每一本书。这些介绍生动活泼，有时强调作者的生涯与人品，有时摘要叙述作品内容，有时援用权威人士的意见，有时劝告读者别为一般错误见解所迷惑，有时对读者早已熟识的作家如莎士比亚、歌德做出新的评价。…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300007167"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-31T02:07:37Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300101192",
@@ -661,9 +795,9 @@
     "rating": 9.0,
     "popularity": 984,
     "chartSignals": {
-      "daily": 976,
-      "weekly": 994,
-      "monthly": 996,
+      "daily": 956,
+      "weekly": 974,
+      "monthly": 976,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -683,7 +817,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245289",
@@ -705,13 +839,13 @@
       "悬疑",
       "微信读书飙升"
     ],
-    "rating": 8.6,
+    "rating": 8.7,
     "popularity": 984,
     "chartSignals": {
       "daily": 1002,
       "weekly": 997,
       "monthly": 980,
-      "heatLabel": "5083人在读",
+      "heatLabel": "5104人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "法医秦明系列2026年新书——众生卷系列第五部",
@@ -730,7 +864,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245977",
@@ -755,7 +889,7 @@
       "daily": 974,
       "weekly": 961,
       "monthly": 952,
-      "heatLabel": "1041人在读",
+      "heatLabel": "942人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "干活拼命，好处轮不到你；功劳别人抢走，锅甩给你来背；别人随便塞过来的杂活…",
@@ -774,7 +908,53 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300242523",
+    "title": "农民自杀研究",
+    "aliases": [],
+    "author": "刘燕舞",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2026,
+    "categories": [
+      "国内出版",
+      "都市"
+    ],
+    "tags": [
+      "国内出版",
+      "都市",
+      "微信读书新书"
+    ],
+    "rating": 8.9,
+    "popularity": 981,
+    "chartSignals": {
+      "daily": 1001,
+      "weekly": 997,
+      "monthly": 892,
+      "heatLabel": "4624人在读",
+      "sourceTag": "微信读书飙升"
+    },
+    "tagline": "本书由作者的博士论文改写，是华中村治学派的代表作。",
+    "summary": "本书由作者的博士论文改写，是华中村治学派的代表作。\n作者用400多天在十余省多个村庄驻村、搜集大量田野案例，于2014年整理成书。致力于揭示中国农民自杀现象在不同社会类型、不同区域以及不同时间段中的差异性分布及其产生与变迁机制，并试图走出经典理论中结构与行动在自杀研究领域毒瘤般的分裂性困境。\n本书主要有如下发现：一是从经验层面来看，本书发现中国农民自杀现象的类型化与空间化特征 ；二是从理论层面来看，本书发现自杀并不是由单一的结构或行动决定的，而是社会结构与自杀行动两者互构…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300242523"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244838",
@@ -818,7 +998,51 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300103427",
+    "title": "只有春天和爱允许入内",
+    "aliases": [],
+    "author": "秦梦轩",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书神作"
+    ],
+    "rating": 9.0,
+    "popularity": 980,
+    "chartSignals": {
+      "daily": 980,
+      "weekly": 998,
+      "monthly": 1000,
+      "heatLabel": "口碑 90%好评 · ★9.0",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "阅读量超1000万，火爆小红书的治愈漫画，“小青椒的客厅”作品集结！献给…",
+    "summary": "阅读量超1000万，火爆小红书的治愈漫画，“小青椒的客厅”作品集结！献给每个装作坚强的大人！\n长大真的是一件好事吗？\n大人不可以哭，不可以闹，甚至还要自己去买生日蛋糕……\n但大人之所以被称为大人，是因为他们的外壳足够大，足以装得下以前所有的自己！\n这是一本画风轻快可爱的漫画书，共情到“大人们”的情绪深处，读完就好像做了一次心灵按摩，温柔且治愈。\n在这本《只有春天和爱允许入内》里，厨房里的水果、餐厅里的盘子、工具箱的螺丝钉等等每个小物件都悄悄存在着自己的烦恼，发生着自己的故…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300103427"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-31T02:07:37Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300211650",
@@ -842,9 +1066,9 @@
     "rating": 9.1,
     "popularity": 980,
     "chartSignals": {
-      "daily": 964,
-      "weekly": 982,
-      "monthly": 984,
+      "daily": 944,
+      "weekly": 962,
+      "monthly": 964,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "微信读书神作"
     },
@@ -864,7 +1088,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_505099",
@@ -893,7 +1117,7 @@
       "daily": 998,
       "weekly": 985,
       "monthly": 976,
-      "heatLabel": "6570人在读",
+      "heatLabel": "6811人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "【2024年新书《伪像报告》连载中】",
@@ -912,7 +1136,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300024283",
@@ -959,50 +1183,48 @@
     "lastSeenAt": "2026-12-28T03:21:44Z"
   },
   {
-    "id": "wr_3300242523",
-    "title": "农民自杀研究",
+    "id": "wr_3300242522",
+    "title": "乡愁：黑塞寻找自我的精神之旅",
     "aliases": [],
-    "author": "刘燕舞",
+    "author": "[德] 赫尔曼·黑塞",
     "language": "zh-Hans",
     "licenseType": "metadata_only",
     "status": "completed",
     "wordCount": 350000,
     "year": 2026,
     "categories": [
-      "国内出版",
-      "都市"
+      "海外出版"
     ],
     "tags": [
-      "国内出版",
-      "都市",
-      "微信读书新书"
+      "海外出版",
+      "神作潜力榜"
     ],
-    "rating": 8.9,
+    "rating": 9.0,
     "popularity": 977,
     "chartSignals": {
-      "daily": 997,
-      "weekly": 993,
-      "monthly": 892,
-      "heatLabel": "4427人在读",
-      "sourceTag": "微信读书飙升"
+      "daily": 977,
+      "weekly": 981,
+      "monthly": 977,
+      "heatLabel": "口碑 90%好评 · ★9.0",
+      "sourceTag": "神作潜力榜"
     },
-    "tagline": "本书由作者的博士论文改写，是华中村治学派的代表作。",
-    "summary": "本书由作者的博士论文改写，是华中村治学派的代表作。\n作者用400多天在十余省多个村庄驻村、搜集大量田野案例，于2014年整理成书。致力于揭示中国农民自杀现象在不同社会类型、不同区域以及不同时间段中的差异性分布及其产生与变迁机制，并试图走出经典理论中结构与行动在自杀研究领域毒瘤般的分裂性困境。\n本书主要有如下发现：一是从经验层面来看，本书发现中国农民自杀现象的类型化与空间化特征 ；二是从理论层面来看，本书发现自杀并不是由单一的结构或行动决定的，而是社会结构与自杀行动两者互构…",
+    "tagline": "这是黑塞的处女作，也是他青年时代的精神自传，一部关于青春、孤独与寻找自我…",
+    "summary": "这是黑塞的处女作，也是他青年时代的精神自传，一部关于青春、孤独与寻找自我的成长小说。\r\n\r\n故事始于瑞士阿尔卑斯山深处的尼米孔村，少年彼得·卡门钦德在严酷而壮美的自然中长大。这里的山峰如沉默的战士，湖泊映照着他早慧而敏感的灵魂。他爱着那带来毁灭与生机的焚风，爱着变幻莫测、象征流浪与渴望的云朵，也爱着村里那些既愚昧又充满生命力的乡亲。然而，故乡的封闭与平庸让他感到窒息，一种莫名的乡愁驱使着他离开。\r\n\r\n他走向城市，走向大学，试图在知识中寻找答案，却在现代文明的喧嚣中迷失自…",
     "seriesId": null,
     "seriesOrder": null,
     "externalIds": {
-      "weread": "3300242523"
+      "weread": "3300242522"
     },
     "coverStyle": {
       "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
+        "#172233",
+        "#2D4263",
+        "#93C5FD"
       ],
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243952",
@@ -1027,7 +1249,7 @@
       "daily": 947,
       "weekly": 945,
       "monthly": 925,
-      "heatLabel": "1100人在读",
+      "heatLabel": "1075人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "我们不是不婚主义，也不是结婚主义，我们是幸福主义。",
@@ -1046,7 +1268,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300036867",
@@ -1070,8 +1292,8 @@
     "chartSignals": {
       "daily": 938,
       "weekly": 920,
-      "monthly": 978,
-      "heatLabel": "427人在读",
+      "monthly": 958,
+      "heatLabel": "406人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "天津卫本是水陆码头，居民五方杂处，性格迥然相异。然燕赵故地，血气刚烈；水…",
@@ -1090,7 +1312,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300024284",
@@ -1114,9 +1336,9 @@
     "rating": 9.4,
     "popularity": 973,
     "chartSignals": {
-      "daily": 987,
-      "weekly": 983,
-      "monthly": 965,
+      "daily": 991,
+      "weekly": 987,
+      "monthly": 969,
       "heatLabel": "1.4万人在读",
       "sourceTag": "微信读书热搜"
     },
@@ -1136,7 +1358,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300144855",
@@ -1161,7 +1383,7 @@
       "daily": 878,
       "weekly": 860,
       "monthly": 856,
-      "heatLabel": "134人在读",
+      "heatLabel": "139人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "想象褶皱从脖颈，慢慢爬上嘴角、面颊和眼睛，皮肤越来越松弛，最后变成薄薄的…",
@@ -1180,7 +1402,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300208945",
@@ -1202,9 +1424,9 @@
     "rating": 9.4,
     "popularity": 973,
     "chartSignals": {
-      "daily": 973,
-      "weekly": 977,
-      "monthly": 973,
+      "daily": 969,
+      "weekly": 973,
+      "monthly": 969,
       "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "神作潜力榜"
     },
@@ -1224,7 +1446,53 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300236123",
+    "title": "中国人缺少什么：西方哲学接受史上两个案例之研究",
+    "aliases": [],
+    "author": "周国平",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2026,
+    "categories": [
+      "国内出版",
+      "都市"
+    ],
+    "tags": [
+      "国内出版",
+      "都市",
+      "神作潜力榜"
+    ],
+    "rating": 9.3,
+    "popularity": 973,
+    "chartSignals": {
+      "daily": 973,
+      "weekly": 977,
+      "monthly": 973,
+      "heatLabel": "口碑 93%好评 · ★9.3",
+      "sourceTag": "神作潜力榜"
+    },
+    "tagline": "本书是周国平重磅学术力作，从酝酿到完成，历时20年。周国平对中国近代思想…",
+    "summary": "本书是周国平重磅学术力作，从酝酿到完成，历时20年。周国平对中国近代思想最有代表性的两个人物严复和王国维，进行了深入详尽的剖析——严复引介英国自由主义，欲为法治社会奠基，却在传统束缚与富强渴望中，演变为实用化的社会进化论；王国维首传德国形而上学，想为国人建立精神信仰，竟遇时代冷遇，最终转身埋首故纸堆。两位思想先驱的突围，折射出中国近代以来的精神困境。周国平以通透的哲学视角，梳理先贤心路，剖析思想脉络，直指中国人深层的精神缺失。百年过去，这份追问从未过时，它照见当下，也指引…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300236123"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-31T02:07:37Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242171",
@@ -1245,13 +1513,13 @@
       "悬疑",
       "神作潜力榜"
     ],
-    "rating": 9.2,
+    "rating": 9.1,
     "popularity": 973,
     "chartSignals": {
-      "daily": 945,
-      "weekly": 949,
-      "monthly": 945,
-      "heatLabel": "口碑 92%好评 · ★9.2",
+      "daily": 941,
+      "weekly": 945,
+      "monthly": 941,
+      "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
     "tagline": "三十八岁的苏晚，把大半人生砸在医美上，拼尽全力维持一张漂亮的皮囊，到头来…",
@@ -1270,7 +1538,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243932",
@@ -1291,13 +1559,13 @@
       "都市",
       "微信读书飙升"
     ],
-    "rating": 8.9,
+    "rating": 9.0,
     "popularity": 973,
     "chartSignals": {
-      "daily": 993,
-      "weekly": 989,
+      "daily": 985,
+      "weekly": 981,
       "monthly": 944,
-      "heatLabel": "1550人在读",
+      "heatLabel": "1701人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "财经作家叶檀，曾是永远赶往下一站的职场强人，在直播间里光鲜夺目，在资本市…",
@@ -1316,7 +1584,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244993",
@@ -1343,7 +1611,7 @@
       "daily": 969,
       "weekly": 987,
       "monthly": 969,
-      "heatLabel": "888人在读",
+      "heatLabel": "836人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "在低增长的日本，一份工资，如何撑起普通人的一生？",
@@ -1362,7 +1630,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_834436",
@@ -1387,7 +1655,7 @@
       "daily": 973,
       "weekly": 969,
       "monthly": 940,
-      "heatLabel": "4225人在读",
+      "heatLabel": "4237人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "All seven eBooks in the multi-award …",
@@ -1406,7 +1674,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300058933",
@@ -1433,7 +1701,7 @@
       "daily": 965,
       "weekly": 961,
       "monthly": 908,
-      "heatLabel": "4989人在读",
+      "heatLabel": "4876人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "历史是万花筒，每个人看到的不同，每个角度看到的也不同。有的人看到了残酷，…",
@@ -1452,7 +1720,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_853116",
@@ -1479,7 +1747,7 @@
       "daily": 911,
       "weekly": 893,
       "monthly": 990,
-      "heatLabel": "3495人在读",
+      "heatLabel": "3466人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "《杀死一只知更鸟》的故事发生在大萧条时期美国南方一个静谧的小镇，几桩离奇…",
@@ -1498,7 +1766,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_841490",
@@ -1545,50 +1813,6 @@
     "lastSeenAt": "2026-12-29T04:07:03Z"
   },
   {
-    "id": "wr_3300119643",
-    "title": "进击的学霸：全三册",
-    "aliases": [],
-    "author": "叶修",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2024,
-    "categories": [
-      "国内出版"
-    ],
-    "tags": [
-      "国内出版",
-      "神作潜力榜"
-    ],
-    "rating": 9.1,
-    "popularity": 969,
-    "chartSignals": {
-      "daily": 961,
-      "weekly": 965,
-      "monthly": 961,
-      "heatLabel": "口碑 91%好评 · ★9.1",
-      "sourceTag": "神作潜力榜"
-    },
-    "tagline": "本书是高中生学习策略类小说，讲述了一群高中生在学习中遇到各种学习困境、心…",
-    "summary": "本书是高中生学习策略类小说，讲述了一群高中生在学习中遇到各种学习困境、心智困境，并最终突破困境，获得心灵成长的故事。\n修远中考失利，带着巨大的失落和不甘，来到一所二流高中的实验班。新高一，新环境，修远却还沉浸在自己是高手、能轻松应对高中学习的幻想中，逃避高强度学习，故意嬉皮笑脸麻痹自己，结果成绩不断退步，最终竟被踢出实验班！班级里其他同学也面临着各自的问题——难题不会做，不适应高中生活，同学关系矛盾，原生家庭障碍，以及对人生和命运的迷茫……\n小说极度写实，充分还原了当代高…",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300119643"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T02:23:46Z"
-  },
-  {
     "id": "wr_182788",
     "title": "北京法源寺（文学性与思想性相结合的经典作品）",
     "aliases": [],
@@ -1605,13 +1829,13 @@
       "历史",
       "微信读书小说榜"
     ],
-    "rating": 9.0,
+    "rating": 9.1,
     "popularity": 969,
     "chartSignals": {
       "daily": 957,
       "weekly": 953,
       "monthly": 920,
-      "heatLabel": "3364人在读",
+      "heatLabel": "3303人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "小说以北京法源寺为叙事舞台，融合历史事件与虚构人物，展现康有为、谭嗣同等…",
@@ -1630,7 +1854,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_31808219",
@@ -1654,9 +1878,9 @@
     "rating": 9.2,
     "popularity": 969,
     "chartSignals": {
-      "daily": 889,
-      "weekly": 893,
-      "monthly": 889,
+      "daily": 893,
+      "weekly": 897,
+      "monthly": 893,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
@@ -1676,7 +1900,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_784278",
@@ -1698,9 +1922,9 @@
     "rating": 9.3,
     "popularity": 969,
     "chartSignals": {
-      "daily": 949,
-      "weekly": 953,
-      "monthly": 949,
+      "daily": 945,
+      "weekly": 949,
+      "monthly": 945,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "神作潜力榜"
     },
@@ -1720,7 +1944,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300139121",
@@ -1744,11 +1968,11 @@
     "rating": 9.0,
     "popularity": 968,
     "chartSignals": {
-      "daily": 909,
-      "weekly": 913,
-      "monthly": 909,
+      "daily": 936,
+      "weekly": 954,
+      "monthly": 956,
       "heatLabel": "口碑 90%好评 · ★9.0",
-      "sourceTag": "神作潜力榜"
+      "sourceTag": "微信读书神作"
     },
     "tagline": "毛姆以东方异域风情为底色，勾勒人性深处的幽暗与闪光。",
     "summary": "毛姆以东方异域风情为底色，勾勒人性深处的幽暗与闪光。\n《面纱》讲述了凯蒂揭开自我虚妄、找寻生命真实意义的救赎之旅——她在情感的漩涡中勇敢抉择、直面自我，最终铸就了自我独立不羁的精神世界。所以《面纱》的结局是决绝的、也是深邃的，世俗意义上的圆满对她来说已不再至高无上。\n作者本人眼中洞悉的复杂人性和经历的尘世的冷暖都凝结在作品人物的身上，使得作品有了比《月亮与六便士》更深沉的现实映照。他独独如此直白地剖析这部作品，恰恰是希望借此向世人袒露自己的灵魂。",
@@ -1766,7 +1990,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300232209",
@@ -1791,7 +2015,7 @@
       "daily": 970,
       "weekly": 952,
       "monthly": 948,
-      "heatLabel": "596人在读",
+      "heatLabel": "576人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "这是一本写给普通人的财商课。作者没有堆砌金融术语，而是把自己和身边人真实…",
@@ -1810,7 +2034,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_25960321",
@@ -1832,9 +2056,9 @@
     "rating": 9.0,
     "popularity": 965,
     "chartSignals": {
-      "daily": 965,
-      "weekly": 969,
-      "monthly": 965,
+      "daily": 961,
+      "weekly": 965,
+      "monthly": 961,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -1854,7 +2078,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300241001",
@@ -1876,9 +2100,9 @@
     "rating": 9.4,
     "popularity": 965,
     "chartSignals": {
-      "daily": 941,
-      "weekly": 945,
-      "monthly": 941,
+      "daily": 937,
+      "weekly": 941,
+      "monthly": 937,
       "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "神作潜力榜"
     },
@@ -1898,7 +2122,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_833650",
@@ -1925,7 +2149,7 @@
       "daily": 957,
       "weekly": 975,
       "monthly": 957,
-      "heatLabel": "1038人在读",
+      "heatLabel": "1022人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "【内含微信读书独家新序】这是一首青春的纪念曲：“我觉得，检验友谊的唯一标…",
@@ -1944,7 +2168,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300160265",
@@ -2017,7 +2241,7 @@
       "daily": 964,
       "weekly": 968,
       "monthly": 984,
-      "heatLabel": "609人在读",
+      "heatLabel": "600人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "1937年12月，日军攻入中国古都南京。几周之内，30多万中国平民和士兵…",
@@ -2036,7 +2260,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_26713355",
@@ -2061,7 +2285,7 @@
       "daily": 961,
       "weekly": 965,
       "monthly": 961,
-      "heatLabel": "3885人在读",
+      "heatLabel": "3887人在读",
       "sourceTag": "微信读书文学"
     },
     "tagline": "奇迹！一部新人首作，上市第一周即登上《纽约时报》畅销榜，至今已累计80周…",
@@ -2080,7 +2304,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243262",
@@ -2125,7 +2349,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244758",
@@ -2147,9 +2371,9 @@
     "rating": 9.5,
     "popularity": 961,
     "chartSignals": {
-      "daily": 961,
-      "weekly": 965,
-      "monthly": 961,
+      "daily": 957,
+      "weekly": 961,
+      "monthly": 957,
       "heatLabel": "口碑 95%好评 · ★9.5",
       "sourceTag": "神作潜力榜"
     },
@@ -2169,7 +2393,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245087",
@@ -2195,9 +2419,9 @@
     "rating": 9.1,
     "popularity": 961,
     "chartSignals": {
-      "daily": 937,
-      "weekly": 941,
-      "monthly": 937,
+      "daily": 933,
+      "weekly": 937,
+      "monthly": 933,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -2217,7 +2441,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300212840",
@@ -2288,7 +2512,7 @@
       "daily": 982,
       "weekly": 964,
       "monthly": 960,
-      "heatLabel": "475人在读",
+      "heatLabel": "471人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "这是两个年轻人拯救世界的俗套故事。",
@@ -2307,7 +2531,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_814146",
@@ -2334,7 +2558,7 @@
       "daily": 960,
       "weekly": 964,
       "monthly": 980,
-      "heatLabel": "1807人在读",
+      "heatLabel": "1816人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "认识一下欧维。他59岁，脾气古怪，嫌东嫌西，带着坚不可摧的原则、每天恪守…",
@@ -2353,7 +2577,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300122278",
@@ -2378,7 +2602,7 @@
       "daily": 977,
       "weekly": 973,
       "monthly": 913,
-      "heatLabel": "2143人在读",
+      "heatLabel": "2230人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "《凡人歌》原著作者兼编剧最新力作！",
@@ -2397,7 +2621,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T20:38:17Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300227861",
@@ -2424,7 +2648,7 @@
       "daily": 963,
       "weekly": 945,
       "monthly": 941,
-      "heatLabel": "5169人在读",
+      "heatLabel": "5149人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "穷人改命顶级阳谋，现象级神剧《天道》原著！",
@@ -2443,7 +2667,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300240773",
@@ -2468,7 +2692,7 @@
       "daily": 953,
       "weekly": 971,
       "monthly": 953,
-      "heatLabel": "2223人在读",
+      "heatLabel": "2243人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "100天 1.6万美元是买你的钱，付给你朋友了。",
@@ -2487,7 +2711,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_816283",
@@ -2509,9 +2733,9 @@
     "rating": 9.0,
     "popularity": 957,
     "chartSignals": {
-      "daily": 933,
-      "weekly": 937,
-      "monthly": 933,
+      "daily": 929,
+      "weekly": 933,
+      "monthly": 929,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -2531,7 +2755,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300220150",
@@ -2553,9 +2777,9 @@
     "rating": 9.0,
     "popularity": 956,
     "chartSignals": {
-      "daily": 948,
-      "weekly": 966,
-      "monthly": 968,
+      "daily": 924,
+      "weekly": 942,
+      "monthly": 944,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -2575,7 +2799,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300230892",
@@ -2599,9 +2823,9 @@
     "rating": 9.2,
     "popularity": 953,
     "chartSignals": {
-      "daily": 929,
-      "weekly": 933,
-      "monthly": 929,
+      "daily": 925,
+      "weekly": 929,
+      "monthly": 925,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
@@ -2621,7 +2845,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242258",
@@ -2643,9 +2867,9 @@
     "rating": 9.7,
     "popularity": 953,
     "chartSignals": {
-      "daily": 880,
-      "weekly": 898,
-      "monthly": 900,
+      "daily": 856,
+      "weekly": 874,
+      "monthly": 876,
       "heatLabel": "口碑 97%好评 · ★9.7",
       "sourceTag": "微信读书神作"
     },
@@ -2665,7 +2889,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243813",
@@ -2692,7 +2916,7 @@
       "daily": 937,
       "weekly": 955,
       "monthly": 937,
-      "heatLabel": "750人在读",
+      "heatLabel": "749人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "看似天真无邪的童谣，却隐藏着令人头皮发麻的凶案！50万读者系列口碑验证，…",
@@ -2711,7 +2935,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245278",
@@ -2736,7 +2960,7 @@
       "daily": 941,
       "weekly": 959,
       "monthly": 941,
-      "heatLabel": "321人在读",
+      "heatLabel": "332人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "真·神仙国漫！全网粉丝超1700万。治愈全网的人气IP，《非人哉》第14…",
@@ -2755,7 +2979,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300236191",
@@ -2823,9 +3047,9 @@
     "rating": 9.2,
     "popularity": 952,
     "chartSignals": {
-      "daily": 952,
-      "weekly": 970,
-      "monthly": 972,
+      "daily": 928,
+      "weekly": 946,
+      "monthly": 948,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "微信读书神作"
     },
@@ -2845,7 +3069,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300199641",
@@ -2869,8 +3093,8 @@
     "chartSignals": {
       "daily": 926,
       "weekly": 908,
-      "monthly": 962,
-      "heatLabel": "889人在读",
+      "monthly": 938,
+      "heatLabel": "878人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "【十年沉淀，陈果博士全新作品。】",
@@ -2889,7 +3113,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_40055543",
@@ -2914,7 +3138,7 @@
       "daily": 952,
       "weekly": 956,
       "monthly": 972,
-      "heatLabel": "5765人在读",
+      "heatLabel": "5651人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "本书是复旦大学经济学院教授兰小欢多年教学与研究内容的凝练，将经济学原理与…",
@@ -2933,7 +3157,51 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_163673",
+    "title": "我的帝王生涯",
+    "aliases": [],
+    "author": "苏童",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "历史"
+    ],
+    "tags": [
+      "历史",
+      "微信读书热搜"
+    ],
+    "rating": 8.0,
+    "popularity": 949,
+    "chartSignals": {
+      "daily": 971,
+      "weekly": 967,
+      "monthly": 949,
+      "heatLabel": "654人在读",
+      "sourceTag": "微信读书热搜"
+    },
+    "tagline": "苏童说，最完美的人生莫过于火与水、毒与蜜的有机统一，这也是我写这部小说最…",
+    "summary": "苏童说，最完美的人生莫过于火与水、毒与蜜的有机统一，这也是我写这部小说最终的动因。\n《我的帝王生涯》讲述少年端白僭登龙位，后从帝王沦为杂耍艺人，却意外地寻找到自由的跌宕命运。这是一个孩子的帝王生涯，也是个人找寻自我的寓言。\n端白被一纸假遗诏推上王位。少年为王，他要扮演很多种角色，却唯独不能做他自己。数年之后，他不出意外地从权力之巅坠落，重获庶民身份，却意外地成为了“走索王”，真正体味了生而为人的尊严……",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "163673"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2B2118",
+        "#574330",
+        "#DFC397"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-30T17:27:53Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_674048",
@@ -2957,9 +3225,9 @@
     "rating": 9.0,
     "popularity": 949,
     "chartSignals": {
-      "daily": 925,
-      "weekly": 929,
-      "monthly": 925,
+      "daily": 921,
+      "weekly": 925,
+      "monthly": 921,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -2979,7 +3247,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_855556",
@@ -3001,10 +3269,10 @@
     "rating": 8.0,
     "popularity": 949,
     "chartSignals": {
-      "daily": 971,
-      "weekly": 967,
-      "monthly": 949,
-      "heatLabel": "1217人在读",
+      "daily": 943,
+      "weekly": 939,
+      "monthly": 921,
+      "heatLabel": "1205人在读",
       "sourceTag": "微信读书热搜"
     },
     "tagline": "《追问》是一部力透纸背的反腐警示录，通过一群落马官员的口述纪实，描摹他们…",
@@ -3023,7 +3291,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300215826",
@@ -3047,9 +3315,9 @@
     "rating": 9.3,
     "popularity": 948,
     "chartSignals": {
-      "daily": 936,
-      "weekly": 954,
-      "monthly": 956,
+      "daily": 912,
+      "weekly": 930,
+      "monthly": 932,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
@@ -3069,7 +3337,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300241936",
@@ -3094,7 +3362,7 @@
       "daily": 950,
       "weekly": 932,
       "monthly": 928,
-      "heatLabel": "644人在读",
+      "heatLabel": "620人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "\"这本书从一张2980元的健身卡开始。它不教你更努力，先教你把买错的东西…",
@@ -3113,7 +3381,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243951",
@@ -3140,7 +3408,7 @@
       "daily": 925,
       "weekly": 943,
       "monthly": 925,
-      "heatLabel": "661人在读",
+      "heatLabel": "650人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "为什么你没做错什么，却总在职场和人际里吃亏？这不是你不够好，而是你拿学生…",
@@ -3159,7 +3427,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245323",
@@ -3181,9 +3449,9 @@
     "rating": 9.8,
     "popularity": 945,
     "chartSignals": {
-      "daily": 921,
-      "weekly": 925,
-      "monthly": 921,
+      "daily": 917,
+      "weekly": 921,
+      "monthly": 917,
       "heatLabel": "口碑 98%好评 · ★9.8",
       "sourceTag": "神作潜力榜"
     },
@@ -3203,7 +3471,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242128",
@@ -3225,9 +3493,9 @@
     "rating": 9.3,
     "popularity": 944,
     "chartSignals": {
-      "daily": 940,
-      "weekly": 958,
-      "monthly": 960,
+      "daily": 916,
+      "weekly": 934,
+      "monthly": 936,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
@@ -3247,7 +3515,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_33628204",
@@ -3272,7 +3540,7 @@
       "daily": 944,
       "weekly": 948,
       "monthly": 964,
-      "heatLabel": "1.3万人在读",
+      "heatLabel": "1.2万人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "为什么我们做事总是急于求成、避难趋易？所谓有耐心，就是要“咬牙坚持、死磕…",
@@ -3291,7 +3559,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_33638775",
@@ -3315,9 +3583,9 @@
     "rating": 9.3,
     "popularity": 944,
     "chartSignals": {
-      "daily": 932,
-      "weekly": 950,
-      "monthly": 952,
+      "daily": 908,
+      "weekly": 926,
+      "monthly": 928,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
@@ -3337,7 +3605,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300123037",
@@ -3454,7 +3722,7 @@
       "daily": 859,
       "weekly": 841,
       "monthly": 837,
-      "heatLabel": "2853人在读",
+      "heatLabel": "2794人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "和丈夫离婚后，三十一岁的我独自来到海边小城熙岭，却在那里邂逅多年未见的祖…",
@@ -3473,7 +3741,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300117523",
@@ -3497,9 +3765,9 @@
     "rating": 9.2,
     "popularity": 941,
     "chartSignals": {
-      "daily": 917,
-      "weekly": 921,
-      "monthly": 917,
+      "daily": 913,
+      "weekly": 917,
+      "monthly": 913,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
@@ -3519,7 +3787,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244474",
@@ -3546,7 +3814,7 @@
       "daily": 913,
       "weekly": 931,
       "monthly": 913,
-      "heatLabel": "413人在读",
+      "heatLabel": "422人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "【微信读书独家首发】2026诺奖得主安妮·卡森最具分量的代表作，均代表其…",
@@ -3565,7 +3833,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300175376",
@@ -3589,9 +3857,9 @@
     "rating": 9.0,
     "popularity": 940,
     "chartSignals": {
-      "daily": 928,
-      "weekly": 946,
-      "monthly": 948,
+      "daily": 904,
+      "weekly": 922,
+      "monthly": 924,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -3611,7 +3879,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_858626",
@@ -3636,7 +3904,7 @@
       "daily": 940,
       "weekly": 944,
       "monthly": 960,
-      "heatLabel": "642人在读",
+      "heatLabel": "655人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "1998年，钱钟书逝世，而他和杨绛唯一的女儿钱瑗已于此前（1997年）先…",
@@ -3655,7 +3923,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_25121818",
@@ -3750,50 +4018,6 @@
     "lastSeenAt": "2026-12-30T02:23:46Z"
   },
   {
-    "id": "wr_163673",
-    "title": "我的帝王生涯",
-    "aliases": [],
-    "author": "苏童",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2024,
-    "categories": [
-      "历史"
-    ],
-    "tags": [
-      "历史",
-      "微信读书热搜"
-    ],
-    "rating": 8.0,
-    "popularity": 937,
-    "chartSignals": {
-      "daily": 959,
-      "weekly": 955,
-      "monthly": 937,
-      "heatLabel": "634人在读",
-      "sourceTag": "微信读书热搜"
-    },
-    "tagline": "苏童说，最完美的人生莫过于火与水、毒与蜜的有机统一，这也是我写这部小说最…",
-    "summary": "苏童说，最完美的人生莫过于火与水、毒与蜜的有机统一，这也是我写这部小说最终的动因。\n《我的帝王生涯》讲述少年端白僭登龙位，后从帝王沦为杂耍艺人，却意外地寻找到自由的跌宕命运。这是一个孩子的帝王生涯，也是个人找寻自我的寓言。\n端白被一纸假遗诏推上王位。少年为王，他要扮演很多种角色，却唯独不能做他自己。数年之后，他不出意外地从权力之巅坠落，重获庶民身份，却意外地成为了“走索王”，真正体味了生而为人的尊严……",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "163673"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2B2118",
-        "#574330",
-        "#DFC397"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
     "id": "wr_3300120031",
     "title": "西施泪",
     "aliases": [],
@@ -3816,7 +4040,7 @@
       "daily": 937,
       "weekly": 933,
       "monthly": 833,
-      "heatLabel": "1189人在读",
+      "heatLabel": "1208人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "中的主人公西施是一个美人，一个绝色美人，一个千古美人。生在杀人夺国时代的…",
@@ -3835,7 +4059,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300230200",
@@ -3856,13 +4080,13 @@
       "都市",
       "神作潜力榜"
     ],
-    "rating": 9.2,
+    "rating": 9.1,
     "popularity": 937,
     "chartSignals": {
-      "daily": 913,
-      "weekly": 917,
-      "monthly": 913,
-      "heatLabel": "口碑 92%好评 · ★9.2",
+      "daily": 909,
+      "weekly": 913,
+      "monthly": 909,
+      "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
     "tagline": "【年代家庭+家长里短+时代变迁】黄土乡村里的岁月回响，普通家庭的烟火悲欢。",
@@ -3881,7 +4105,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300239419",
@@ -3908,7 +4132,7 @@
       "daily": 933,
       "weekly": 951,
       "monthly": 933,
-      "heatLabel": "2058人在读",
+      "heatLabel": "2021人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "《金瓶梅》，是具有浓郁哲学思辨色彩的现实主义经典巨著，明写西门庆与众多女…",
@@ -3927,7 +4151,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243811",
@@ -3951,10 +4175,10 @@
     "rating": 9.3,
     "popularity": 936,
     "chartSignals": {
-      "daily": 924,
-      "weekly": 942,
-      "monthly": 944,
-      "heatLabel": "口碑 94%好评 · ★9.3",
+      "daily": 900,
+      "weekly": 918,
+      "monthly": 920,
+      "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
     "tagline": "他们也曾二十多岁：没方向、没资源、没人看好。",
@@ -3973,7 +4197,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300003962",
@@ -4085,11 +4309,11 @@
     "rating": 9.6,
     "popularity": 933,
     "chartSignals": {
-      "daily": 905,
-      "weekly": 909,
-      "monthly": 905,
+      "daily": 932,
+      "weekly": 950,
+      "monthly": 952,
       "heatLabel": "口碑 96%好评 · ★9.6",
-      "sourceTag": "神作潜力榜"
+      "sourceTag": "微信读书神作"
     },
     "tagline": "一条小狗的陪伴与观察，一个女人的觉醒与逃离。伍尔夫继《奥兰多》之后，再次…",
     "summary": "一条小狗的陪伴与观察，一个女人的觉醒与逃离。伍尔夫继《奥兰多》之后，再次借历史素材展开想象，通过狗的观察，影射维多利亚时代的社会阶级、性别关系以及人与动物的情感联结。\r\n\r\n这是一部打破常规的创新之作，伍尔夫以一只西班牙猎犬弗勒希的视角，重构了维多利亚时代著名女诗人伊丽莎白·巴雷特·勃朗宁的生平。弗勒希并非普通的宠物，他是连接孤独诗人与广阔世界的纽带。\r\n\r\n故事始于弗勒希在米特福德小姐家中的童年，那里只有破旧的家具和贫穷的写作生活。随后，他被赠予幽居在伦敦温坡街五十号的…",
@@ -4107,7 +4331,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244785",
@@ -4132,7 +4356,7 @@
       "daily": 917,
       "weekly": 935,
       "monthly": 917,
-      "heatLabel": "447人在读",
+      "heatLabel": "425人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "【全网千万粉丝内容创作者小Lin给普通人绘制的金钱运行地图。用人人都能懂…",
@@ -4151,7 +4375,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_34367263",
@@ -4178,7 +4402,7 @@
       "daily": 921,
       "weekly": 925,
       "monthly": 921,
-      "heatLabel": "3845人在读",
+      "heatLabel": "3816人在读",
       "sourceTag": "微信读书精品小说"
     },
     "tagline": "真人有声书已上线，点击“听”-“真人有声版”可收听！",
@@ -4197,7 +4421,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300227268",
@@ -4219,9 +4443,9 @@
     "rating": 9.5,
     "popularity": 932,
     "chartSignals": {
-      "daily": 920,
-      "weekly": 938,
-      "monthly": 940,
+      "daily": 896,
+      "weekly": 914,
+      "monthly": 916,
       "heatLabel": "口碑 95%好评 · ★9.5",
       "sourceTag": "微信读书神作"
     },
@@ -4241,7 +4465,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243972",
@@ -4260,13 +4484,13 @@
       "国内出版",
       "微信读书飙升"
     ],
-    "rating": 8.6,
+    "rating": 8.7,
     "popularity": 932,
     "chartSignals": {
       "daily": 954,
       "weekly": 937,
       "monthly": 932,
-      "heatLabel": "403人在读",
+      "heatLabel": "408人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "海川市驻京办被称为官场里的百慕大。历任主任都不得善终，上一任挪用公款入狱…",
@@ -4285,7 +4509,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300138106",
@@ -4351,10 +4575,10 @@
     "rating": 9.2,
     "popularity": 929,
     "chartSignals": {
-      "daily": 943,
-      "weekly": 939,
-      "monthly": 921,
-      "heatLabel": "333人在读",
+      "daily": 947,
+      "weekly": 943,
+      "monthly": 925,
+      "heatLabel": "319人在读",
       "sourceTag": "微信读书热搜"
     },
     "tagline": "AI  会写纪要、也会算表格、查资料，可很多人还是宁愿自己干。这并不是不…",
@@ -4373,7 +4597,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245666",
@@ -4399,9 +4623,9 @@
     "rating": 9.1,
     "popularity": 929,
     "chartSignals": {
-      "daily": 901,
-      "weekly": 905,
-      "monthly": 901,
+      "daily": 905,
+      "weekly": 909,
+      "monthly": 905,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -4421,7 +4645,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300217410",
@@ -4487,9 +4711,9 @@
     "rating": 9.3,
     "popularity": 928,
     "chartSignals": {
-      "daily": 916,
-      "weekly": 934,
-      "monthly": 936,
+      "daily": 892,
+      "weekly": 910,
+      "monthly": 912,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
@@ -4509,7 +4733,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_33483909",
@@ -4538,7 +4762,7 @@
       "daily": 928,
       "weekly": 932,
       "monthly": 948,
-      "heatLabel": "1787人在读",
+      "heatLabel": "1755人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "罗翔推荐。长达四十年的恶女编年史，被网友称为“被嫌弃的松子的黑化”、“更…",
@@ -4557,7 +4781,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_848673",
@@ -4713,13 +4937,13 @@
       "海外出版",
       "微信读书神作"
     ],
-    "rating": 9.3,
+    "rating": 9.4,
     "popularity": 924,
     "chartSignals": {
-      "daily": 912,
-      "weekly": 930,
-      "monthly": 932,
-      "heatLabel": "口碑 94%好评 · ★9.3",
+      "daily": 888,
+      "weekly": 906,
+      "monthly": 908,
+      "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "微信读书神作"
     },
     "tagline": "在祛魅的时代，如何选择值得从事的志业？启发无数青年的经典演讲，献给每个站…",
@@ -4738,7 +4962,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_35551088",
@@ -4763,7 +4987,7 @@
       "daily": 924,
       "weekly": 928,
       "monthly": 944,
-      "heatLabel": "5091人在读",
+      "heatLabel": "5038人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "蛤蟆先生一向爱笑爱闹，如今却一反常态地郁郁寡欢。他一个人躲在屋里，连起床…",
@@ -4782,7 +5006,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300107894",
@@ -4807,7 +5031,7 @@
       "daily": 891,
       "weekly": 873,
       "monthly": 869,
-      "heatLabel": "1386人在读",
+      "heatLabel": "1359人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "余华献给被原生家庭伤害过的孩子的自传，看完从胆小怯懦变得松弛强大！",
@@ -4826,7 +5050,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300226915",
@@ -4847,13 +5071,13 @@
       "都市",
       "微信读书神作"
     ],
-    "rating": 9.2,
+    "rating": 9.1,
     "popularity": 920,
     "chartSignals": {
-      "daily": 908,
-      "weekly": 926,
-      "monthly": 928,
-      "heatLabel": "口碑 92%好评 · ★9.2",
+      "daily": 884,
+      "weekly": 902,
+      "monthly": 904,
+      "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "微信读书神作"
     },
     "tagline": "【知名心理咨询师陈海贤重磅新作，给每个中国人的家庭之书。走进咨询现场，解…",
@@ -4872,7 +5096,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_857863",
@@ -4897,7 +5121,7 @@
       "daily": 920,
       "weekly": 924,
       "monthly": 940,
-      "heatLabel": "2238人在读",
+      "heatLabel": "2209人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "很多人都笑我。但他们是我的朋友我们都很快乐。",
@@ -4916,7 +5140,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300196086",
@@ -5074,9 +5298,9 @@
     "rating": 9.5,
     "popularity": 917,
     "chartSignals": {
-      "daily": 897,
-      "weekly": 901,
-      "monthly": 897,
+      "daily": 901,
+      "weekly": 905,
+      "monthly": 901,
       "heatLabel": "口碑 95%好评 · ★9.5",
       "sourceTag": "神作潜力榜"
     },
@@ -5096,7 +5320,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242223",
@@ -5120,8 +5344,8 @@
     "chartSignals": {
       "daily": 918,
       "weekly": 900,
-      "monthly": 922,
-      "heatLabel": "381人在读",
+      "monthly": 898,
+      "heatLabel": "385人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "北平财政所科员老李厌倦平庸婚姻，向往诗意爱情。在张大哥撮合与同事离婚风波…",
@@ -5140,7 +5364,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300120003",
@@ -5164,9 +5388,9 @@
     "rating": 9.0,
     "popularity": 913,
     "chartSignals": {
-      "daily": 893,
-      "weekly": 897,
-      "monthly": 893,
+      "daily": 897,
+      "weekly": 901,
+      "monthly": 897,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -5186,7 +5410,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300114615",
@@ -5210,9 +5434,9 @@
     "rating": 9.6,
     "popularity": 912,
     "chartSignals": {
-      "daily": 900,
-      "weekly": 918,
-      "monthly": 920,
+      "daily": 876,
+      "weekly": 894,
+      "monthly": 896,
       "heatLabel": "口碑 96%好评 · ★9.6",
       "sourceTag": "微信读书神作"
     },
@@ -5232,7 +5456,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_32764984",
@@ -5349,7 +5573,7 @@
       "daily": 909,
       "weekly": 927,
       "monthly": 909,
-      "heatLabel": "257人在读",
+      "heatLabel": "246人在读",
       "sourceTag": "微信读书新书"
     },
     "tagline": "学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知而不愠，不亦君子乎？…",
@@ -5368,7 +5592,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-29T17:44:00Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300235851",
@@ -5438,9 +5662,9 @@
     "rating": 9.2,
     "popularity": 908,
     "chartSignals": {
-      "daily": 896,
-      "weekly": 914,
-      "monthly": 916,
+      "daily": 872,
+      "weekly": 890,
+      "monthly": 892,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "微信读书神作"
     },
@@ -5460,7 +5684,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_499",
@@ -5507,7 +5731,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_25615385",
@@ -5532,7 +5756,7 @@
       "daily": 927,
       "weekly": 923,
       "monthly": 905,
-      "heatLabel": "1.2万人在读",
+      "heatLabel": "1.1万人在读",
       "sourceTag": "微信读书热搜"
     },
     "tagline": "一名深陷自卑、无能与不幸福的青年，听到了一名哲人主张的“世界无比单纯，人…",
@@ -5551,51 +5775,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-29T17:44:00Z",
-    "lastSeenAt": "2026-12-29T17:44:00Z"
-  },
-  {
-    "id": "wr_3300242522",
-    "title": "乡愁：黑塞寻找自我的精神之旅",
-    "aliases": [],
-    "author": "[德] 赫尔曼·黑塞",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2026,
-    "categories": [
-      "海外出版"
-    ],
-    "tags": [
-      "海外出版",
-      "神作潜力榜"
-    ],
-    "rating": 9.0,
-    "popularity": 905,
-    "chartSignals": {
-      "daily": 885,
-      "weekly": 889,
-      "monthly": 885,
-      "heatLabel": "口碑 90%好评 · ★9.0",
-      "sourceTag": "神作潜力榜"
-    },
-    "tagline": "这是黑塞的处女作，也是他青年时代的精神自传，一部关于青春、孤独与寻找自我…",
-    "summary": "这是黑塞的处女作，也是他青年时代的精神自传，一部关于青春、孤独与寻找自我的成长小说。\r\n\r\n故事始于瑞士阿尔卑斯山深处的尼米孔村，少年彼得·卡门钦德在严酷而壮美的自然中长大。这里的山峰如沉默的战士，湖泊映照着他早慧而敏感的灵魂。他爱着那带来毁灭与生机的焚风，爱着变幻莫测、象征流浪与渴望的云朵，也爱着村里那些既愚昧又充满生命力的乡亲。然而，故乡的封闭与平庸让他感到窒息，一种莫名的乡愁驱使着他离开。\r\n\r\n他走向城市，走向大学，试图在知识中寻找答案，却在现代文明的喧嚣中迷失自…",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300242522"
-    },
-    "coverStyle": {
-      "palette": [
-        "#172233",
-        "#2D4263",
-        "#93C5FD"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_48996214",
@@ -5665,9 +5845,9 @@
     "rating": 9.7,
     "popularity": 904,
     "chartSignals": {
-      "daily": 892,
-      "weekly": 910,
-      "monthly": 912,
+      "daily": 868,
+      "weekly": 886,
+      "monthly": 888,
       "heatLabel": "口碑 97%好评 · ★9.7",
       "sourceTag": "微信读书神作"
     },
@@ -5687,7 +5867,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300020529",
@@ -5713,7 +5893,7 @@
       "daily": 867,
       "weekly": 849,
       "monthly": 886,
-      "heatLabel": "1633人在读",
+      "heatLabel": "1645人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "★ 东野圭吾名作，2022版新译本！",
@@ -5732,7 +5912,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300167301",
@@ -5756,9 +5936,9 @@
     "rating": 9.0,
     "popularity": 901,
     "chartSignals": {
-      "daily": 881,
-      "weekly": 885,
-      "monthly": 881,
+      "daily": 889,
+      "weekly": 893,
+      "monthly": 889,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -5778,7 +5958,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300232007",
@@ -5846,9 +6026,9 @@
     "rating": 9.4,
     "popularity": 900,
     "chartSignals": {
-      "daily": 888,
-      "weekly": 906,
-      "monthly": 908,
+      "daily": 864,
+      "weekly": 882,
+      "monthly": 884,
       "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "微信读书神作"
     },
@@ -5868,7 +6048,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_567360",
@@ -5893,7 +6073,7 @@
       "daily": 900,
       "weekly": 904,
       "monthly": 920,
-      "heatLabel": "1425人在读",
+      "heatLabel": "1384人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "私生女玛丽雅姆在父亲的宅院门口苦苦守候，回到家却看到因绝望而上吊自杀的母…",
@@ -5912,7 +6092,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_223229",
@@ -5961,7 +6141,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300205209",
@@ -5983,9 +6163,9 @@
     "rating": 9.0,
     "popularity": 896,
     "chartSignals": {
-      "daily": 884,
-      "weekly": 902,
-      "monthly": 904,
+      "daily": 860,
+      "weekly": 878,
+      "monthly": 880,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "微信读书神作"
     },
@@ -6005,7 +6185,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300143375",
@@ -6027,9 +6207,9 @@
     "rating": 9.0,
     "popularity": 893,
     "chartSignals": {
-      "daily": 869,
-      "weekly": 873,
-      "monthly": 869,
+      "daily": 877,
+      "weekly": 881,
+      "monthly": 877,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -6049,7 +6229,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300217712",
@@ -6161,9 +6341,9 @@
     "rating": 9.2,
     "popularity": 888,
     "chartSignals": {
-      "daily": 876,
-      "weekly": 894,
-      "monthly": 896,
+      "daily": 852,
+      "weekly": 870,
+      "monthly": 872,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "微信读书神作"
     },
@@ -6183,7 +6363,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_32070899",
@@ -6210,7 +6390,7 @@
       "daily": 888,
       "weekly": 892,
       "monthly": 908,
-      "heatLabel": "418人在读",
+      "heatLabel": "415人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "八旬素人作家杨本芬讲述“我和妈妈”的故事，数十万读者口碑推荐，获12项文…",
@@ -6229,7 +6409,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_11",
@@ -6276,7 +6456,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_857",
@@ -6325,7 +6505,53 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300241816",
+    "title": "奥兰多：伍尔夫笔下的爱与失去",
+    "aliases": [],
+    "author": "[英]弗吉尼亚·伍尔夫",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2026,
+    "categories": [
+      "海外出版",
+      "奇幻"
+    ],
+    "tags": [
+      "海外出版",
+      "奇幻",
+      "神作潜力榜"
+    ],
+    "rating": 9.3,
+    "popularity": 885,
+    "chartSignals": {
+      "daily": 885,
+      "weekly": 889,
+      "monthly": 885,
+      "heatLabel": "口碑 93%好评 · ★9.3",
+      "sourceTag": "神作潜力榜"
+    },
+    "tagline": "伍尔夫意识流巅峰之作，一场关于爱、失去与创作的奇幻旅程。",
+    "summary": "伍尔夫意识流巅峰之作，一场关于爱、失去与创作的奇幻旅程。\r\n\r\n这是一部跨越四百年时光、打破性别界限的奇幻传记。主人公奥兰多生于伊丽莎白一世时代的英国贵族家庭，英俊、富有且才华横溢。他在君士坦丁堡的一次漫长沉睡后醒来，竟从少年变成了少女。然而，性别与身份的转换并未中断他的生命体验，反而让他得以穿越历史的迷雾，亲历了维多利亚时代的伦敦沙龙、吉卜赛营地的篝火以及现代都市的喧嚣。\r\n\r\n伍尔夫以戏谑而深情的笔触，解构了传统传记的严肃性。奥兰多始终在修改那首未完成的长诗《橡树》，…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300241816"
+    },
+    "coverStyle": {
+      "palette": [
+        "#172233",
+        "#2D4263",
+        "#93C5FD"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-30T17:27:53Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300244014",
@@ -6349,9 +6575,9 @@
     "rating": 9.1,
     "popularity": 885,
     "chartSignals": {
-      "daily": 865,
-      "weekly": 869,
-      "monthly": 865,
+      "daily": 869,
+      "weekly": 873,
+      "monthly": 869,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -6371,7 +6597,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245613",
@@ -6434,13 +6660,13 @@
       "国内出版",
       "微信读书飙升"
     ],
-    "rating": 8.1,
+    "rating": 8.0,
     "popularity": 884,
     "chartSignals": {
       "daily": 906,
       "weekly": 888,
       "monthly": 884,
-      "heatLabel": "140人在读",
+      "heatLabel": "221人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "成年人的绝交，总是静悄悄。",
@@ -6459,7 +6685,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_26435429",
@@ -6553,7 +6779,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_37782",
@@ -6603,7 +6829,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300241823",
@@ -6624,13 +6850,13 @@
       "都市",
       "神作潜力榜"
     ],
-    "rating": 9.1,
+    "rating": 9.0,
     "popularity": 881,
     "chartSignals": {
-      "daily": 861,
-      "weekly": 865,
-      "monthly": 861,
-      "heatLabel": "口碑 90%好评 · ★9.1",
+      "daily": 873,
+      "weekly": 877,
+      "monthly": 873,
+      "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
     "tagline": "自卑未必是缺陷，阿德勒说，它可以成为往前走的起点。",
@@ -6649,7 +6875,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245826",
@@ -6787,7 +7013,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_4351",
@@ -6836,7 +7062,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_504",
@@ -6886,7 +7112,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300054149",
@@ -6913,7 +7139,7 @@
       "daily": 880,
       "weekly": 884,
       "monthly": 900,
-      "heatLabel": "423人在读",
+      "heatLabel": "426人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "人生半程，一边是幸福的开始：事业有成，成立家庭，初为人父；一边是绝望的袭…",
@@ -6932,7 +7158,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300165491",
@@ -6956,9 +7182,9 @@
     "rating": 9.3,
     "popularity": 880,
     "chartSignals": {
-      "daily": 868,
-      "weekly": 886,
-      "monthly": 888,
+      "daily": 844,
+      "weekly": 862,
+      "monthly": 864,
       "heatLabel": "口碑 93%好评 · ★9.3",
       "sourceTag": "微信读书神作"
     },
@@ -6978,7 +7204,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300246709",
@@ -6999,13 +7225,13 @@
       "悬疑",
       "微信读书飙升"
     ],
-    "rating": 8.8,
+    "rating": 8.7,
     "popularity": 880,
     "chartSignals": {
       "daily": 902,
       "weekly": 884,
       "monthly": 880,
-      "heatLabel": "113人在读",
+      "heatLabel": "132人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "《省委班子》作者许开祯社会派官场悬疑小说。",
@@ -7024,7 +7250,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_23736455",
@@ -7049,7 +7275,7 @@
       "daily": 871,
       "weekly": 853,
       "monthly": 849,
-      "heatLabel": "1512人在读",
+      "heatLabel": "1505人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "阿莉莎与杰罗姆是一对表姐弟自小青梅竹马。阿莉莎常常和杰罗姆在花园后面的长…",
@@ -7068,7 +7294,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_24973659",
@@ -7092,9 +7318,9 @@
     "rating": 9.0,
     "popularity": 877,
     "chartSignals": {
-      "daily": 857,
-      "weekly": 861,
-      "monthly": 857,
+      "daily": 865,
+      "weekly": 869,
+      "monthly": 865,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -7114,53 +7340,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_3300241816",
-    "title": "奥兰多：伍尔夫笔下的爱与失去",
-    "aliases": [],
-    "author": "[英]弗吉尼亚·伍尔夫",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2026,
-    "categories": [
-      "海外出版",
-      "奇幻"
-    ],
-    "tags": [
-      "海外出版",
-      "奇幻",
-      "神作潜力榜"
-    ],
-    "rating": 9.2,
-    "popularity": 877,
-    "chartSignals": {
-      "daily": 877,
-      "weekly": 881,
-      "monthly": 877,
-      "heatLabel": "口碑 92%好评 · ★9.2",
-      "sourceTag": "神作潜力榜"
-    },
-    "tagline": "伍尔夫意识流巅峰之作，一场关于爱、失去与创作的奇幻旅程。",
-    "summary": "伍尔夫意识流巅峰之作，一场关于爱、失去与创作的奇幻旅程。\r\n\r\n这是一部跨越四百年时光、打破性别界限的奇幻传记。主人公奥兰多生于伊丽莎白一世时代的英国贵族家庭，英俊、富有且才华横溢。他在君士坦丁堡的一次漫长沉睡后醒来，竟从少年变成了少女。然而，性别与身份的转换并未中断他的生命体验，反而让他得以穿越历史的迷雾，亲历了维多利亚时代的伦敦沙龙、吉卜赛营地的篝火以及现代都市的喧嚣。\r\n\r\n伍尔夫以戏谑而深情的笔触，解构了传统传记的严肃性。奥兰多始终在修改那首未完成的长诗《橡树》，…",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300241816"
-    },
-    "coverStyle": {
-      "palette": [
-        "#172233",
-        "#2D4263",
-        "#93C5FD"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_40666978",
@@ -7233,7 +7413,7 @@
       "daily": 876,
       "weekly": 880,
       "monthly": 896,
-      "heatLabel": "839人在读",
+      "heatLabel": "850人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "20世纪70年代末，苏州棉纺厂家属区一条小巷里住着庄家、林家、吴家三个家…",
@@ -7252,7 +7432,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300241873",
@@ -7276,9 +7456,9 @@
     "rating": 9.2,
     "popularity": 876,
     "chartSignals": {
-      "daily": 864,
-      "weekly": 882,
-      "monthly": 884,
+      "daily": 840,
+      "weekly": 858,
+      "monthly": 860,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "微信读书神作"
     },
@@ -7298,7 +7478,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300246663",
@@ -7325,7 +7505,7 @@
       "daily": 898,
       "weekly": 880,
       "monthly": 876,
-      "heatLabel": "186人在读",
+      "heatLabel": "175人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "本书延续了贾雷德・戴蒙德对人类社会历史发展问题的关注，主要讨论一个经典议…",
@@ -7344,7 +7524,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_1007",
@@ -7391,7 +7571,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_4582",
@@ -7441,7 +7621,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_509",
@@ -7490,7 +7670,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300060235",
@@ -7514,9 +7694,9 @@
     "rating": 9.0,
     "popularity": 873,
     "chartSignals": {
-      "daily": 853,
-      "weekly": 857,
-      "monthly": 853,
+      "daily": 861,
+      "weekly": 865,
+      "monthly": 861,
       "heatLabel": "口碑 90%好评 · ★9.0",
       "sourceTag": "神作潜力榜"
     },
@@ -7536,97 +7716,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_3300123006",
-    "title": "自由古巴：革命、救赎与新生（好望角丛书）",
-    "aliases": [],
-    "author": "[美]艾达·费雷尔",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2024,
-    "categories": [
-      "海外出版",
-      "历史"
-    ],
-    "tags": [
-      "海外出版",
-      "历史",
-      "微信读书飙升"
-    ],
-    "rating": 8.1,
-    "popularity": 872,
-    "chartSignals": {
-      "daily": 882,
-      "weekly": 864,
-      "monthly": 860,
-      "heatLabel": "145人在读",
-      "sourceTag": "微信读书飙升"
-    },
-    "tagline": "接连斩获普利策历史奖、《洛杉矶时报》历史图书奖、多位普利策奖得主倾力推荐…",
-    "summary": "接连斩获普利策历史奖、《洛杉矶时报》历史图书奖、多位普利策奖得主倾力推荐，《经济学人》、科克斯书评、《华尔街日报》、《卫报》多家知名媒体推荐；\n国内少有的古巴通史类著作，古巴裔历史学家集大成之作，讲述了跨越五个世纪的古巴历史，其内容之广与丰富，是其他古巴历史作品难以望其项背的。此外，摆脱了传统的英雄叙事，用散文般的笔触讲述了古巴人的故事，是一部史诗般的权威的古巴历史作品。\n既是一部史诗般的古巴历史，也是一部美国与古巴两国的关系史，讲述了这两个国家几百年来难解的纠葛。 古巴…",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300123006"
-    },
-    "coverStyle": {
-      "palette": [
-        "#172233",
-        "#2D4263",
-        "#93C5FD"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-29T17:44:00Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_3300246462",
-    "title": "不合脚的婚姻",
-    "aliases": [],
-    "author": "南驰",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2026,
-    "categories": [
-      "国内出版"
-    ],
-    "tags": [
-      "国内出版",
-      "微信读书飙升"
-    ],
-    "rating": 8.1,
-    "popularity": 872,
-    "chartSignals": {
-      "daily": 894,
-      "weekly": 876,
-      "monthly": 872,
-      "heatLabel": "112人在读",
-      "sourceTag": "微信读书飙升"
-    },
-    "tagline": "她有一双三十六码半的脚，却被塞进三十六码的婚姻里。",
-    "summary": "她有一双三十六码半的脚，却被塞进三十六码的婚姻里。\r\n胡穗子曾是爱笑的姑娘，笑声能绕过两层楼梯，拐进叶知秋的耳朵里。可自从生了孩子滚滚，这位外人眼中的\"模范妻子\"，就一点点活成一具沉默的躯壳。丈夫叶知秋在婆媳之间只会回避、和稀泥，把\"我以为这样最好\"当成了爱；婆婆李瑞英打着恩情与规矩的旗号，将她坐月子的委屈、育儿的焦虑、做母亲的尊严，一样样碾碎。产房外的崩溃、医院走廊里的一跪，终于把她推向产后抑郁的深渊。她越来越看不见自己，也渐渐被孩子当成陌生人。\r\n这本书不渲染撕破脸的…",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300246462"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_41077542",
@@ -7675,6 +7765,96 @@
     "lastSeenAt": "2026-12-30T17:27:53Z"
   },
   {
+    "id": "wr_3300123006",
+    "title": "自由古巴：革命、救赎与新生（好望角丛书）",
+    "aliases": [],
+    "author": "[美]艾达·费雷尔",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "海外出版",
+      "历史"
+    ],
+    "tags": [
+      "海外出版",
+      "历史",
+      "微信读书飙升"
+    ],
+    "rating": 8.1,
+    "popularity": 872,
+    "chartSignals": {
+      "daily": 882,
+      "weekly": 864,
+      "monthly": 860,
+      "heatLabel": "143人在读",
+      "sourceTag": "微信读书飙升"
+    },
+    "tagline": "接连斩获普利策历史奖、《洛杉矶时报》历史图书奖、多位普利策奖得主倾力推荐…",
+    "summary": "接连斩获普利策历史奖、《洛杉矶时报》历史图书奖、多位普利策奖得主倾力推荐，《经济学人》、科克斯书评、《华尔街日报》、《卫报》多家知名媒体推荐；\n国内少有的古巴通史类著作，古巴裔历史学家集大成之作，讲述了跨越五个世纪的古巴历史，其内容之广与丰富，是其他古巴历史作品难以望其项背的。此外，摆脱了传统的英雄叙事，用散文般的笔触讲述了古巴人的故事，是一部史诗般的权威的古巴历史作品。\n既是一部史诗般的古巴历史，也是一部美国与古巴两国的关系史，讲述了这两个国家几百年来难解的纠葛。 古巴…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300123006"
+    },
+    "coverStyle": {
+      "palette": [
+        "#172233",
+        "#2D4263",
+        "#93C5FD"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-29T17:44:00Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
+    "id": "wr_3300246462",
+    "title": "不合脚的婚姻",
+    "aliases": [],
+    "author": "南驰",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2026,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书飙升"
+    ],
+    "rating": 8.2,
+    "popularity": 872,
+    "chartSignals": {
+      "daily": 894,
+      "weekly": 876,
+      "monthly": 872,
+      "heatLabel": "101人在读",
+      "sourceTag": "微信读书飙升"
+    },
+    "tagline": "她有一双三十六码半的脚，却被塞进三十六码的婚姻里。",
+    "summary": "她有一双三十六码半的脚，却被塞进三十六码的婚姻里。\r\n胡穗子曾是爱笑的姑娘，笑声能绕过两层楼梯，拐进叶知秋的耳朵里。可自从生了孩子滚滚，这位外人眼中的\"模范妻子\"，就一点点活成一具沉默的躯壳。丈夫叶知秋在婆媳之间只会回避、和稀泥，把\"我以为这样最好\"当成了爱；婆婆李瑞英打着恩情与规矩的旗号，将她坐月子的委屈、育儿的焦虑、做母亲的尊严，一样样碾碎。产房外的崩溃、医院走廊里的一跪，终于把她推向产后抑郁的深渊。她越来越看不见自己，也渐渐被孩子当成陌生人。\r\n这本书不渲染撕破脸的…",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300246462"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-30T17:27:53Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
     "id": "wr_52626907",
     "title": "锦医春色",
     "aliases": [],
@@ -7691,13 +7871,13 @@
       "国内出版",
       "微信读书飙升"
     ],
-    "rating": 8.7,
+    "rating": 8.6,
     "popularity": 872,
     "chartSignals": {
       "daily": 886,
       "weekly": 868,
       "monthly": 864,
-      "heatLabel": "827人在读",
+      "heatLabel": "840人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "穿越成大炎朝第一医婆传人，冯初晨感叹科学尽头是玄学。",
@@ -7716,7 +7896,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_1008",
@@ -7763,7 +7943,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_510",
@@ -7812,7 +7992,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_6168",
@@ -7862,51 +8042,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_3300017312",
-    "title": "孙子译注",
-    "aliases": [],
-    "author": "郭化若",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2016,
-    "categories": [
-      "国内出版"
-    ],
-    "tags": [
-      "国内出版",
-      "微信读书飙升"
-    ],
-    "rating": 9.2,
-    "popularity": 868,
-    "chartSignals": {
-      "daily": 890,
-      "weekly": 872,
-      "monthly": 868,
-      "heatLabel": "166人在读",
-      "sourceTag": "微信读书飙升"
-    },
-    "tagline": "《孙子兵法》是我国古代著名兵书。本书译、注并重，并以军事家的眼光研究《孙…",
-    "summary": "《孙子兵法》是我国古代著名兵书。本书译、注并重，并以军事家的眼光研究《孙子》，多有独到之处。",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300017312"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242349",
@@ -7951,6 +8087,50 @@
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
     "lastSeenAt": "2026-12-30T17:27:53Z"
+  },
+  {
+    "id": "wr_3300017312",
+    "title": "孙子译注",
+    "aliases": [],
+    "author": "郭化若",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2016,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书飙升"
+    ],
+    "rating": 9.2,
+    "popularity": 868,
+    "chartSignals": {
+      "daily": 890,
+      "weekly": 872,
+      "monthly": 868,
+      "heatLabel": "173人在读",
+      "sourceTag": "微信读书飙升"
+    },
+    "tagline": "《孙子兵法》是我国古代著名兵书。本书译、注并重，并以军事家的眼光研究《孙…",
+    "summary": "《孙子兵法》是我国古代著名兵书。本书译、注并重，并以军事家的眼光研究《孙子》，多有独到之处。",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300017312"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-30T17:27:53Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300131225",
@@ -8042,7 +8222,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_6174",
@@ -8092,7 +8272,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_26447797",
@@ -8117,7 +8297,7 @@
       "daily": 887,
       "weekly": 869,
       "monthly": 865,
-      "heatLabel": "2552人在读",
+      "heatLabel": "2561人在读",
       "sourceTag": "微信读书小说榜"
     },
     "tagline": "莫言曾坦言：“你可以不看我所有的作品，但你如果要了解我，应该看我的《丰乳…",
@@ -8136,7 +8316,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300245962",
@@ -8183,50 +8363,6 @@
     "lastSeenAt": "2026-12-29T04:07:03Z"
   },
   {
-    "id": "wr_3300104586",
-    "title": "在峡江的转弯处：陈行甲人生笔记",
-    "aliases": [],
-    "author": "陈行甲",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2024,
-    "categories": [
-      "国内出版"
-    ],
-    "tags": [
-      "国内出版",
-      "微信读书总榜"
-    ],
-    "rating": 9.3,
-    "popularity": 864,
-    "chartSignals": {
-      "daily": 864,
-      "weekly": 868,
-      "monthly": 884,
-      "heatLabel": "1093人在读",
-      "sourceTag": "微信读书总榜"
-    },
-    "tagline": "《在峡江的转弯处：陈行甲人生笔记》是陈行甲的自传体随笔，从童年岁月写起，…",
-    "summary": "《在峡江的转弯处：陈行甲人生笔记》是陈行甲的自传体随笔，从童年岁月写起，写母亲，写爱人；写了从大学毕业到基层工作九年多的生活经历；回顾了作者在巴东任县委书记期间的工作和生活；讲述了作者转场公益几年来的经历和感受。从本书中，作者用鲜活的故事和大量的细节讲述了一个普通人的爱与成长，以及如何在世事变幻中守住内心和实践的知行合一。",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "3300104586"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
     "id": "wr_3300203790",
     "title": "西线无战事",
     "aliases": [],
@@ -8271,6 +8407,50 @@
     "lastSeenAt": "2026-12-30T17:27:53Z"
   },
   {
+    "id": "wr_3300104586",
+    "title": "在峡江的转弯处：陈行甲人生笔记",
+    "aliases": [],
+    "author": "陈行甲",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2024,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书总榜"
+    ],
+    "rating": 9.3,
+    "popularity": 864,
+    "chartSignals": {
+      "daily": 864,
+      "weekly": 868,
+      "monthly": 884,
+      "heatLabel": "1103人在读",
+      "sourceTag": "微信读书总榜"
+    },
+    "tagline": "《在峡江的转弯处：陈行甲人生笔记》是陈行甲的自传体随笔，从童年岁月写起，…",
+    "summary": "《在峡江的转弯处：陈行甲人生笔记》是陈行甲的自传体随笔，从童年岁月写起，写母亲，写爱人；写了从大学毕业到基层工作九年多的生活经历；回顾了作者在巴东任县委书记期间的工作和生活；讲述了作者转场公益几年来的经历和感受。从本书中，作者用鲜活的故事和大量的细节讲述了一个普通人的爱与成长，以及如何在世事变幻中守住内心和实践的知行合一。",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "3300104586"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
+  },
+  {
     "id": "wr_3300084899",
     "title": "德米安：彷徨少年时（黑塞精选集）",
     "aliases": [],
@@ -8290,9 +8470,9 @@
     "rating": 9.1,
     "popularity": 861,
     "chartSignals": {
-      "daily": 845,
-      "weekly": 849,
-      "monthly": 845,
+      "daily": 853,
+      "weekly": 857,
+      "monthly": 853,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -8312,7 +8492,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242807",
@@ -8361,6 +8541,52 @@
     "lastSeenAt": "2026-12-30T02:23:46Z"
   },
   {
+    "id": "wr_27612636",
+    "title": "急诊医师值班日志",
+    "aliases": [],
+    "author": "宗建平",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2017,
+    "categories": [
+      "国内出版",
+      "都市"
+    ],
+    "tags": [
+      "国内出版",
+      "都市",
+      "微信读书神作"
+    ],
+    "rating": 9.3,
+    "popularity": 860,
+    "chartSignals": {
+      "daily": 844,
+      "weekly": 862,
+      "monthly": 864,
+      "heatLabel": "口碑 93%好评 · ★9.3",
+      "sourceTag": "微信读书神作"
+    },
+    "tagline": "本书是作者基于自己多年的临床急诊工作经历，将所遇到的典型病例集结出版，主…",
+    "summary": "本书是作者基于自己多年的临床急诊工作经历，将所遇到的典型病例集结出版，主要通过故事叙述的形式再现实际病例的就医场景，帮助青年医生建立正确的临床诊疗思维并提升临床问题处理能力，先以浙江急诊公众（微信）的形式在网上发布，受到大家较好评价，其中多篇文章被健康报、医学界等杂志转发。本书语言通俗易懂，案例典型，将作为急诊医师的培训教材之一使用，同时亦可作为科普读物供普通大众阅读。",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "27612636"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-30T17:27:53Z"
+  },
+  {
     "id": "bgm_1116",
     "title": "異国迷路のクロワーゼ 1",
     "aliases": [],
@@ -8405,7 +8631,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_4657",
@@ -8452,7 +8678,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "bgm_6175",
@@ -8502,53 +8728,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-27T09:58:54Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_27612636",
-    "title": "急诊医师值班日志",
-    "aliases": [],
-    "author": "宗建平",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2017,
-    "categories": [
-      "国内出版",
-      "都市"
-    ],
-    "tags": [
-      "国内出版",
-      "都市",
-      "微信读书神作"
-    ],
-    "rating": 9.3,
-    "popularity": 860,
-    "chartSignals": {
-      "daily": 844,
-      "weekly": 862,
-      "monthly": 864,
-      "heatLabel": "口碑 93%好评 · ★9.3",
-      "sourceTag": "微信读书神作"
-    },
-    "tagline": "本书是作者基于自己多年的临床急诊工作经历，将所遇到的典型病例集结出版，主…",
-    "summary": "本书是作者基于自己多年的临床急诊工作经历，将所遇到的典型病例集结出版，主要通过故事叙述的形式再现实际病例的就医场景，帮助青年医生建立正确的临床诊疗思维并提升临床问题处理能力，先以浙江急诊公众（微信）的形式在网上发布，受到大家较好评价，其中多篇文章被健康报、医学界等杂志转发。本书语言通俗易懂，案例典型，将作为急诊医师的培训教材之一使用，同时亦可作为科普读物供普通大众阅读。",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "27612636"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_32206126",
@@ -8573,7 +8753,7 @@
       "daily": 860,
       "weekly": 864,
       "monthly": 880,
-      "heatLabel": "1174人在读",
+      "heatLabel": "1162人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "补习班国文名师李国华是同一栋高级住宅的邻居，崇拜文学的房思琪同样崇拜饱读…",
@@ -8592,7 +8772,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_40726681",
@@ -8662,9 +8842,9 @@
     "rating": 9.2,
     "popularity": 857,
     "chartSignals": {
-      "daily": 841,
-      "weekly": 845,
-      "monthly": 841,
+      "daily": 849,
+      "weekly": 853,
+      "monthly": 849,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
@@ -8684,53 +8864,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
-  },
-  {
-    "id": "wr_23549144",
-    "title": "亮剑",
-    "aliases": [
-      "亮剑（同名电视剧原著）"
-    ],
-    "author": "都梁",
-    "language": "zh-Hans",
-    "licenseType": "metadata_only",
-    "status": "completed",
-    "wordCount": 350000,
-    "year": 2017,
-    "categories": [
-      "国内出版"
-    ],
-    "tags": [
-      "国内出版",
-      "微信读书总榜"
-    ],
-    "rating": 9.4,
-    "popularity": 856,
-    "chartSignals": {
-      "daily": 856,
-      "weekly": 860,
-      "monthly": 876,
-      "heatLabel": "302人在读",
-      "sourceTag": "微信读书总榜"
-    },
-    "tagline": "李云龙是一个叱咤风云、百战沙场的职业军人，是一个一生都在血与火中搏斗的名…",
-    "summary": "李云龙是一个叱咤风云、百战沙场的职业军人，是一个一生都在血与火中搏斗的名将。他的人生信条是：面对强大的对手，明知不敌，也要毅然亮剑，即使倒下，也要成为一座山、一道岭。在战争与和平的时空转换中，他的人生注定要成为一个传奇。",
-    "seriesId": null,
-    "seriesOrder": null,
-    "externalIds": {
-      "weread": "23549144"
-    },
-    "coverStyle": {
-      "palette": [
-        "#2A1F18",
-        "#523D2E",
-        "#E6C17A"
-      ],
-      "motif": "classic"
-    },
-    "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242036",
@@ -8775,6 +8909,52 @@
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
     "lastSeenAt": "2026-12-30T17:27:53Z"
+  },
+  {
+    "id": "wr_23549144",
+    "title": "亮剑",
+    "aliases": [
+      "亮剑（同名电视剧原著）"
+    ],
+    "author": "都梁",
+    "language": "zh-Hans",
+    "licenseType": "metadata_only",
+    "status": "completed",
+    "wordCount": 350000,
+    "year": 2017,
+    "categories": [
+      "国内出版"
+    ],
+    "tags": [
+      "国内出版",
+      "微信读书总榜"
+    ],
+    "rating": 9.4,
+    "popularity": 856,
+    "chartSignals": {
+      "daily": 856,
+      "weekly": 860,
+      "monthly": 876,
+      "heatLabel": "306人在读",
+      "sourceTag": "微信读书总榜"
+    },
+    "tagline": "李云龙是一个叱咤风云、百战沙场的职业军人，是一个一生都在血与火中搏斗的名…",
+    "summary": "李云龙是一个叱咤风云、百战沙场的职业军人，是一个一生都在血与火中搏斗的名将。他的人生信条是：面对强大的对手，明知不敌，也要毅然亮剑，即使倒下，也要成为一座山、一道岭。在战争与和平的时空转换中，他的人生注定要成为一个传奇。",
+    "seriesId": null,
+    "seriesOrder": null,
+    "externalIds": {
+      "weread": "23549144"
+    },
+    "coverStyle": {
+      "palette": [
+        "#2A1F18",
+        "#523D2E",
+        "#E6C17A"
+      ],
+      "motif": "classic"
+    },
+    "firstSeenAt": "2026-12-28T03:21:44Z",
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300148294",
@@ -8840,9 +9020,9 @@
     "rating": 9.1,
     "popularity": 853,
     "chartSignals": {
-      "daily": 837,
-      "weekly": 841,
-      "monthly": 837,
+      "daily": 845,
+      "weekly": 849,
+      "monthly": 845,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -8862,7 +9042,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_25658234",
@@ -9067,7 +9247,7 @@
       "daily": 852,
       "weekly": 856,
       "monthly": 872,
-      "heatLabel": "1230人在读",
+      "heatLabel": "1213人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "2017中国好书，第七届鲁迅文学奖获奖作品。阿勒泰的葵花比阿尔勒的葵花更…",
@@ -9086,7 +9266,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_26785290",
@@ -9113,7 +9293,7 @@
       "daily": 874,
       "weekly": 856,
       "monthly": 852,
-      "heatLabel": "208人在读",
+      "heatLabel": "204人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "1932年，德国斯图加特市维滕贝格的亚历山大中学，16岁犹太少年汉斯·施…",
@@ -9132,7 +9312,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300115175",
@@ -9198,9 +9378,9 @@
     "rating": 9.4,
     "popularity": 849,
     "chartSignals": {
-      "daily": 833,
-      "weekly": 837,
-      "monthly": 833,
+      "daily": 841,
+      "weekly": 845,
+      "monthly": 841,
       "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "神作潜力榜"
     },
@@ -9220,7 +9400,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300241132",
@@ -9287,13 +9467,13 @@
       "都市",
       "微信读书飙升"
     ],
-    "rating": 9.3,
+    "rating": 9.4,
     "popularity": 848,
     "chartSignals": {
       "daily": 870,
       "weekly": 852,
       "monthly": 848,
-      "heatLabel": "210人在读",
+      "heatLabel": "211人在读",
       "sourceTag": "微信读书飙升"
     },
     "tagline": "2001年11月，洛基·莫修尔回到家中，开枪杀死妻子和两个孩子，随后自杀…",
@@ -9312,7 +9492,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-30T17:27:53Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300243460",
@@ -9333,13 +9513,13 @@
       "都市",
       "神作潜力榜"
     ],
-    "rating": 9.1,
+    "rating": 9.2,
     "popularity": 845,
     "chartSignals": {
-      "daily": 829,
-      "weekly": 833,
-      "monthly": 829,
-      "heatLabel": "口碑 91%好评 · ★9.1",
+      "daily": 837,
+      "weekly": 841,
+      "monthly": 837,
+      "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
     "tagline": "天天加班却拿不到好绩效？埋头苦干，带团队却总是一身累、一身怨？如果你也遇…",
@@ -9358,7 +9538,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300177485",
@@ -9429,7 +9609,7 @@
       "daily": 844,
       "weekly": 848,
       "monthly": 864,
-      "heatLabel": "139人在读",
+      "heatLabel": "134人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "销量与口碑俱佳的生活漫画神作，重版出来！",
@@ -9448,7 +9628,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300240207",
@@ -9470,9 +9650,9 @@
     "rating": 9.4,
     "popularity": 841,
     "chartSignals": {
-      "daily": 825,
-      "weekly": 829,
-      "monthly": 825,
+      "daily": 833,
+      "weekly": 837,
+      "monthly": 833,
       "heatLabel": "口碑 94%好评 · ★9.4",
       "sourceTag": "神作潜力榜"
     },
@@ -9492,7 +9672,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_33617657",
@@ -9519,7 +9699,7 @@
       "daily": 840,
       "weekly": 844,
       "monthly": 860,
-      "heatLabel": "710人在读",
+      "heatLabel": "714人在读",
       "sourceTag": "微信读书总榜"
     },
     "tagline": "本书启发无数大师，深刻影响现当代科学。“平面国”已然成为全球范围内超级文…",
@@ -9538,7 +9718,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T17:27:53Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300240048",
@@ -9562,9 +9742,9 @@
     "rating": 9.2,
     "popularity": 837,
     "chartSignals": {
-      "daily": 837,
-      "weekly": 841,
-      "monthly": 837,
+      "daily": 829,
+      "weekly": 833,
+      "monthly": 829,
       "heatLabel": "口碑 92%好评 · ★9.2",
       "sourceTag": "神作潜力榜"
     },
@@ -9584,7 +9764,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T02:23:46Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300207901",
@@ -9608,9 +9788,9 @@
     "rating": 9.1,
     "popularity": 833,
     "chartSignals": {
-      "daily": 833,
-      "weekly": 837,
-      "monthly": 833,
+      "daily": 825,
+      "weekly": 829,
+      "monthly": 825,
       "heatLabel": "口碑 91%好评 · ★9.1",
       "sourceTag": "神作潜力榜"
     },
@@ -9630,7 +9810,7 @@
       "motif": "classic"
     },
     "firstSeenAt": "2026-12-28T03:21:44Z",
-    "lastSeenAt": "2026-12-30T02:23:46Z"
+    "lastSeenAt": "2026-12-31T02:07:37Z"
   },
   {
     "id": "wr_3300242993",
