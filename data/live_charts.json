@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:56:49Z",
+  "updatedAt": "2027-01-02T02:24:16Z",
   "provider": "weread_public_web",
   "boards": {
     "rising": [
@@ -8,8 +8,8 @@
         "rank": 1,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 2735,
-        "heatLabel": "2735人在读",
+        "readingCount": 2955,
+        "heatLabel": "2955人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -17,8 +17,8 @@
         "rank": 2,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2141,
+        "heatLabel": "2141人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -26,7 +26,7 @@
         "rank": 3,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 17744,
+        "readingCount": 17655,
         "heatLabel": "1.8万人在读",
         "sourceTag": "微信读书飙升"
       },
@@ -35,8 +35,8 @@
         "rank": 4,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 7284,
-        "heatLabel": "7284人在读",
+        "readingCount": 7419,
+        "heatLabel": "7419人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -44,8 +44,8 @@
         "rank": 5,
         "rating": 8.6,
         "praisePct": 86,
-        "readingCount": 4419,
-        "heatLabel": "4419人在读",
+        "readingCount": 4492,
+        "heatLabel": "4492人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -53,8 +53,8 @@
         "rank": 6,
         "rating": 8.7,
         "praisePct": 86,
-        "readingCount": 9133,
-        "heatLabel": "9133人在读",
+        "readingCount": 9147,
+        "heatLabel": "9147人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -62,8 +62,8 @@
         "rank": 7,
         "rating": 7.9,
         "praisePct": 79,
-        "readingCount": 2303,
-        "heatLabel": "2303人在读",
+        "readingCount": 2478,
+        "heatLabel": "2478人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -71,8 +71,8 @@
         "rank": 8,
         "rating": 8.8,
         "praisePct": 88,
-        "readingCount": 5441,
-        "heatLabel": "5441人在读",
+        "readingCount": 5908,
+        "heatLabel": "5908人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -80,17 +80,17 @@
         "rank": 9,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 3084,
-        "heatLabel": "3084人在读",
+        "readingCount": 3156,
+        "heatLabel": "3156人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300244853",
         "rank": 10,
-        "rating": 8.4,
-        "praisePct": 84,
-        "readingCount": 3782,
-        "heatLabel": "3782人在读",
+        "rating": 8.5,
+        "praisePct": 85,
+        "readingCount": 3701,
+        "heatLabel": "3701人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -98,8 +98,8 @@
         "rank": 11,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 360,
-        "heatLabel": "360人在读",
+        "readingCount": 397,
+        "heatLabel": "397人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -107,8 +107,8 @@
         "rank": 12,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 386,
-        "heatLabel": "386人在读",
+        "readingCount": 387,
+        "heatLabel": "387人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -116,8 +116,8 @@
         "rank": 13,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1751,
-        "heatLabel": "1751人在读",
+        "readingCount": 1770,
+        "heatLabel": "1770人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -125,8 +125,8 @@
         "rank": 14,
         "rating": 8.8,
         "praisePct": 88,
-        "readingCount": 705,
-        "heatLabel": "705人在读",
+        "readingCount": 715,
+        "heatLabel": "715人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -134,8 +134,8 @@
         "rank": 15,
         "rating": 8.7,
         "praisePct": 86,
-        "readingCount": 432,
-        "heatLabel": "432人在读",
+        "readingCount": 443,
+        "heatLabel": "443人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -143,17 +143,17 @@
         "rank": 16,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 428,
-        "heatLabel": "428人在读",
+        "readingCount": 431,
+        "heatLabel": "431人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300188594",
         "rank": 17,
-        "rating": 7.7,
-        "praisePct": 77,
-        "readingCount": 420,
-        "heatLabel": "420人在读",
+        "rating": 7.8,
+        "praisePct": 78,
+        "readingCount": 439,
+        "heatLabel": "439人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -161,8 +161,8 @@
         "rank": 18,
         "rating": 7.2,
         "praisePct": 75,
-        "readingCount": 719,
-        "heatLabel": "719人在读",
+        "readingCount": 718,
+        "heatLabel": "718人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -170,8 +170,8 @@
         "rank": 19,
         "rating": 9.1,
         "praisePct": 90,
-        "readingCount": 658,
-        "heatLabel": "658人在读",
+        "readingCount": 670,
+        "heatLabel": "670人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -179,8 +179,8 @@
         "rank": 20,
         "rating": 8.5,
         "praisePct": 85,
-        "readingCount": 994,
-        "heatLabel": "994人在读",
+        "readingCount": 985,
+        "heatLabel": "985人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -188,8 +188,8 @@
         "rank": 21,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 626,
-        "heatLabel": "626人在读",
+        "readingCount": 638,
+        "heatLabel": "638人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -197,8 +197,8 @@
         "rank": 22,
         "rating": 9.1,
         "praisePct": 90,
-        "readingCount": 2842,
-        "heatLabel": "2842人在读",
+        "readingCount": 2871,
+        "heatLabel": "2871人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -206,8 +206,8 @@
         "rank": 23,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1024,
-        "heatLabel": "1024人在读",
+        "readingCount": 1043,
+        "heatLabel": "1043人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -215,8 +215,8 @@
         "rank": 24,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1228,
-        "heatLabel": "1228人在读",
+        "readingCount": 1199,
+        "heatLabel": "1199人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -224,8 +224,8 @@
         "rank": 25,
         "rating": 7.5,
         "praisePct": 75,
-        "readingCount": 461,
-        "heatLabel": "461人在读",
+        "readingCount": 484,
+        "heatLabel": "484人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -233,8 +233,8 @@
         "rank": 26,
         "rating": 8.4,
         "praisePct": 84,
-        "readingCount": 452,
-        "heatLabel": "452人在读",
+        "readingCount": 472,
+        "heatLabel": "472人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -242,35 +242,35 @@
         "rank": 27,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 3492,
-        "heatLabel": "3492人在读",
+        "readingCount": 3481,
+        "heatLabel": "3481人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300246674",
         "rank": 28,
-        "rating": 7.8,
-        "praisePct": 78,
-        "readingCount": 150,
-        "heatLabel": "150人在读",
+        "rating": 8.1,
+        "praisePct": 81,
+        "readingCount": 164,
+        "heatLabel": "164人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300246958",
         "rank": 29,
-        "rating": 7.3,
+        "rating": 7.4,
         "praisePct": 75,
-        "readingCount": 257,
-        "heatLabel": "257人在读",
+        "readingCount": 284,
+        "heatLabel": "284人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300246649",
         "rank": 30,
-        "rating": 7.6,
-        "praisePct": 76,
-        "readingCount": 276,
-        "heatLabel": "276人在读",
+        "rating": 7.7,
+        "praisePct": 77,
+        "readingCount": 284,
+        "heatLabel": "284人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -278,8 +278,8 @@
         "rank": 31,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 235,
-        "heatLabel": "235人在读",
+        "readingCount": 245,
+        "heatLabel": "245人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -287,8 +287,8 @@
         "rank": 32,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 321,
-        "heatLabel": "321人在读",
+        "readingCount": 277,
+        "heatLabel": "277人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -296,8 +296,8 @@
         "rank": 33,
         "rating": 8.1,
         "praisePct": 81,
-        "readingCount": 229,
-        "heatLabel": "229人在读",
+        "readingCount": 250,
+        "heatLabel": "250人在读",
         "sourceTag": "微信读书飙升"
       },
       {
@@ -305,17 +305,17 @@
         "rank": 34,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 234,
-        "heatLabel": "234人在读",
+        "readingCount": 240,
+        "heatLabel": "240人在读",
         "sourceTag": "微信读书飙升"
       },
       {
         "bookId": "wr_3300245356",
         "rank": 35,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 251,
-        "heatLabel": "251人在读",
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 278,
+        "heatLabel": "278人在读",
         "sourceTag": "微信读书飙升"
       }
     ],
@@ -325,8 +325,8 @@
         "rank": 1,
         "rating": 8.7,
         "praisePct": 86,
-        "readingCount": 9133,
-        "heatLabel": "9133人在读",
+        "readingCount": 9147,
+        "heatLabel": "9147人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -334,8 +334,8 @@
         "rank": 2,
         "rating": 8.6,
         "praisePct": 86,
-        "readingCount": 4419,
-        "heatLabel": "4419人在读",
+        "readingCount": 4492,
+        "heatLabel": "4492人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -343,8 +343,8 @@
         "rank": 3,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 7284,
-        "heatLabel": "7284人在读",
+        "readingCount": 7419,
+        "heatLabel": "7419人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -352,8 +352,8 @@
         "rank": 4,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 3084,
-        "heatLabel": "3084人在读",
+        "readingCount": 3156,
+        "heatLabel": "3156人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -361,8 +361,8 @@
         "rank": 5,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2141,
+        "heatLabel": "2141人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -370,8 +370,8 @@
         "rank": 6,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 9964,
-        "heatLabel": "9964人在读",
+        "readingCount": 9996,
+        "heatLabel": "9996人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -379,7 +379,7 @@
         "rank": 7,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 17744,
+        "readingCount": 17655,
         "heatLabel": "1.8万人在读",
         "sourceTag": "微信读书小说榜"
       },
@@ -388,8 +388,8 @@
         "rank": 8,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 9429,
-        "heatLabel": "9429人在读",
+        "readingCount": 9392,
+        "heatLabel": "9392人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -397,8 +397,8 @@
         "rank": 9,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2603,
-        "heatLabel": "2603人在读",
+        "readingCount": 2632,
+        "heatLabel": "2632人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -406,8 +406,8 @@
         "rank": 10,
         "rating": 9.3,
         "praisePct": 94,
-        "readingCount": 3756,
-        "heatLabel": "3756人在读",
+        "readingCount": 3760,
+        "heatLabel": "3760人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -415,8 +415,8 @@
         "rank": 11,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 2735,
-        "heatLabel": "2735人在读",
+        "readingCount": 2955,
+        "heatLabel": "2955人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -424,8 +424,8 @@
         "rank": 12,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 4272,
-        "heatLabel": "4272人在读",
+        "readingCount": 4285,
+        "heatLabel": "4285人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -433,8 +433,8 @@
         "rank": 13,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 1911,
-        "heatLabel": "1911人在读",
+        "readingCount": 1942,
+        "heatLabel": "1942人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -442,8 +442,8 @@
         "rank": 14,
         "rating": 9.1,
         "praisePct": 90,
-        "readingCount": 2842,
-        "heatLabel": "2842人在读",
+        "readingCount": 2871,
+        "heatLabel": "2871人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -451,8 +451,8 @@
         "rank": 15,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 6692,
-        "heatLabel": "6692人在读",
+        "readingCount": 6709,
+        "heatLabel": "6709人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -460,8 +460,8 @@
         "rank": 16,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 4876,
-        "heatLabel": "4876人在读",
+        "readingCount": 4861,
+        "heatLabel": "4861人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -469,8 +469,8 @@
         "rank": 17,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2105,
+        "heatLabel": "2105人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -478,8 +478,8 @@
         "rank": 18,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4207,
-        "heatLabel": "4207人在读",
+        "readingCount": 4179,
+        "heatLabel": "4179人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -487,8 +487,8 @@
         "rank": 19,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 957,
-        "heatLabel": "957人在读",
+        "readingCount": 979,
+        "heatLabel": "979人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -496,8 +496,8 @@
         "rank": 20,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3696,
-        "heatLabel": "3696人在读",
+        "readingCount": 3733,
+        "heatLabel": "3733人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -505,8 +505,8 @@
         "rank": 21,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2975,
-        "heatLabel": "2975人在读",
+        "readingCount": 3001,
+        "heatLabel": "3001人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -514,15 +514,15 @@
         "rank": 22,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3594,
-        "heatLabel": "3594人在读",
+        "readingCount": 3564,
+        "heatLabel": "3564人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
         "bookId": "wr_3300243262",
         "rank": 23,
         "rating": 8.7,
-        "praisePct": 86,
+        "praisePct": 87,
         "readingCount": 819,
         "heatLabel": "819人在读",
         "sourceTag": "微信读书小说榜"
@@ -532,8 +532,8 @@
         "rank": 24,
         "rating": 8.8,
         "praisePct": 88,
-        "readingCount": 707,
-        "heatLabel": "707人在读",
+        "readingCount": 715,
+        "heatLabel": "715人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -541,8 +541,8 @@
         "rank": 25,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4119,
-        "heatLabel": "4119人在读",
+        "readingCount": 4132,
+        "heatLabel": "4132人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -550,8 +550,8 @@
         "rank": 26,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1834,
-        "heatLabel": "1834人在读",
+        "readingCount": 1846,
+        "heatLabel": "1846人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -559,8 +559,8 @@
         "rank": 27,
         "rating": 7.2,
         "praisePct": 75,
-        "readingCount": 1286,
-        "heatLabel": "1286人在读",
+        "readingCount": 1275,
+        "heatLabel": "1275人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -568,8 +568,8 @@
         "rank": 28,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 4027,
-        "heatLabel": "4027人在读",
+        "readingCount": 4057,
+        "heatLabel": "4057人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -577,8 +577,8 @@
         "rank": 29,
         "rating": 8.5,
         "praisePct": 85,
-        "readingCount": 2118,
-        "heatLabel": "2118人在读",
+        "readingCount": 2134,
+        "heatLabel": "2134人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -586,8 +586,8 @@
         "rank": 30,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2994,
-        "heatLabel": "2994人在读",
+        "readingCount": 3084,
+        "heatLabel": "3084人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -595,8 +595,8 @@
         "rank": 31,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 2478,
-        "heatLabel": "2478人在读",
+        "readingCount": 2527,
+        "heatLabel": "2527人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -604,8 +604,8 @@
         "rank": 32,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1804,
-        "heatLabel": "1804人在读",
+        "readingCount": 1794,
+        "heatLabel": "1794人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -613,8 +613,8 @@
         "rank": 33,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 2068,
-        "heatLabel": "2068人在读",
+        "readingCount": 2100,
+        "heatLabel": "2100人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -622,8 +622,8 @@
         "rank": 34,
         "rating": 7.9,
         "praisePct": 79,
-        "readingCount": 2303,
-        "heatLabel": "2303人在读",
+        "readingCount": 2478,
+        "heatLabel": "2478人在读",
         "sourceTag": "微信读书小说榜"
       },
       {
@@ -631,37 +631,37 @@
         "rank": 35,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 3125,
-        "heatLabel": "3125人在读",
+        "readingCount": 3145,
+        "heatLabel": "3145人在读",
         "sourceTag": "微信读书小说榜"
       }
     ],
     "hot_search": [
       {
-        "bookId": "wr_28069414",
-        "rank": 1,
-        "rating": 8.7,
-        "praisePct": 86,
-        "readingCount": 9133,
-        "heatLabel": "9133人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
         "bookId": "wr_35325277",
-        "rank": 2,
+        "rank": 1,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 2735,
-        "heatLabel": "2735人在读",
+        "readingCount": 2955,
+        "heatLabel": "2955人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_24019719",
-        "rank": 3,
+        "rank": 2,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 862,
-        "heatLabel": "862人在读",
+        "readingCount": 912,
+        "heatLabel": "912人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
+        "bookId": "wr_28069414",
+        "rank": 3,
+        "rating": 8.7,
+        "praisePct": 86,
+        "readingCount": 9147,
+        "heatLabel": "9147人在读",
         "sourceTag": "微信读书热搜"
       },
       {
@@ -669,26 +669,26 @@
         "rank": 4,
         "rating": 7.9,
         "praisePct": 79,
-        "readingCount": 2303,
-        "heatLabel": "2303人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
-        "bookId": "wr_3300242523",
-        "rank": 5,
-        "rating": 8.9,
-        "praisePct": 89,
-        "readingCount": 3122,
-        "heatLabel": "3122人在读",
+        "readingCount": 2478,
+        "heatLabel": "2478人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_3300071652",
+        "rank": 5,
+        "rating": 8.9,
+        "praisePct": 89,
+        "readingCount": 470,
+        "heatLabel": "470人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
+        "bookId": "wr_3300242523",
         "rank": 6,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 454,
-        "heatLabel": "454人在读",
+        "readingCount": 3052,
+        "heatLabel": "3052人在读",
         "sourceTag": "微信读书热搜"
       },
       {
@@ -696,26 +696,26 @@
         "rank": 7,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 17744,
+        "readingCount": 17655,
         "heatLabel": "1.8万人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_3300238256",
         "rank": 8,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 75,
-        "heatLabel": "75人在读",
+        "rating": 9.3,
+        "praisePct": 93,
+        "readingCount": 76,
+        "heatLabel": "76人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_3300235345",
         "rank": 9,
-        "rating": 8.4,
-        "praisePct": 84,
-        "readingCount": 308,
-        "heatLabel": "308人在读",
+        "rating": 8.5,
+        "praisePct": 85,
+        "readingCount": 322,
+        "heatLabel": "322人在读",
         "sourceTag": "微信读书热搜"
       },
       {
@@ -723,8 +723,8 @@
         "rank": 10,
         "rating": 8.3,
         "praisePct": 83,
-        "readingCount": 511,
-        "heatLabel": "511人在读",
+        "readingCount": 516,
+        "heatLabel": "516人在读",
         "sourceTag": "微信读书热搜"
       },
       {
@@ -732,44 +732,44 @@
         "rank": 11,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2141,
+        "heatLabel": "2141人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
+        "bookId": "wr_3300241873",
+        "rank": 12,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 531,
+        "heatLabel": "531人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_3300024284",
-        "rank": 12,
+        "rank": 13,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 11675,
+        "readingCount": 11711,
         "heatLabel": "1.2万人在读",
         "sourceTag": "微信读书热搜"
       },
       {
+        "bookId": "wr_3300193296",
+        "rank": 14,
+        "rating": 7.7,
+        "praisePct": 77,
+        "readingCount": 281,
+        "heatLabel": "281人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
         "bookId": "wr_3300181064",
-        "rank": 13,
+        "rank": 15,
         "rating": 8.1,
         "praisePct": 81,
-        "readingCount": 195,
-        "heatLabel": "195人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
-        "bookId": "wr_3300244230",
-        "rank": 14,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 309,
-        "heatLabel": "309人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
-        "bookId": "nobel_snow_country",
-        "rank": 15,
-        "rating": 7.2,
-        "praisePct": 75,
-        "readingCount": 719,
-        "heatLabel": "719人在读",
+        "readingCount": 191,
+        "heatLabel": "191人在读",
         "sourceTag": "微信读书热搜"
       },
       {
@@ -777,44 +777,44 @@
         "rank": 16,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1013,
-        "heatLabel": "1013人在读",
+        "readingCount": 1025,
+        "heatLabel": "1025人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
+        "bookId": "wr_3300244230",
+        "rank": 17,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 318,
+        "heatLabel": "318人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "cn_wurenshenghuan",
-        "rank": 17,
+        "rank": 18,
         "rating": 8.1,
         "praisePct": 81,
-        "readingCount": 599,
-        "heatLabel": "599人在读",
+        "readingCount": 582,
+        "heatLabel": "582人在读",
+        "sourceTag": "微信读书热搜"
+      },
+      {
+        "bookId": "nobel_snow_country",
+        "rank": 19,
+        "rating": 7.2,
+        "praisePct": 75,
+        "readingCount": 718,
+        "heatLabel": "718人在读",
         "sourceTag": "微信读书热搜"
       },
       {
         "bookId": "wr_37724838",
-        "rank": 18,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 578,
-        "heatLabel": "578人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
-        "bookId": "wr_834436",
-        "rank": 19,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 3492,
-        "heatLabel": "3492人在读",
-        "sourceTag": "微信读书热搜"
-      },
-      {
-        "bookId": "wr_3300241873",
         "rank": 20,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 502,
-        "heatLabel": "502人在读",
+        "readingCount": 572,
+        "heatLabel": "572人在读",
         "sourceTag": "微信读书热搜"
       }
     ],
@@ -824,8 +824,8 @@
         "rank": 1,
         "rating": 8.6,
         "praisePct": 86,
-        "readingCount": 4419,
-        "heatLabel": "4419人在读",
+        "readingCount": 4492,
+        "heatLabel": "4492人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -833,17 +833,17 @@
         "rank": 2,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 3084,
-        "heatLabel": "3084人在读",
+        "readingCount": 3156,
+        "heatLabel": "3156人在读",
         "sourceTag": "微信读书新书"
       },
       {
         "bookId": "wr_3300244853",
         "rank": 3,
-        "rating": 8.4,
-        "praisePct": 84,
-        "readingCount": 3782,
-        "heatLabel": "3782人在读",
+        "rating": 8.5,
+        "praisePct": 85,
+        "readingCount": 3701,
+        "heatLabel": "3701人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -851,8 +851,8 @@
         "rank": 4,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2141,
+        "heatLabel": "2141人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -860,8 +860,8 @@
         "rank": 5,
         "rating": 7.7,
         "praisePct": 77,
-        "readingCount": 533,
-        "heatLabel": "533人在读",
+        "readingCount": 550,
+        "heatLabel": "550人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -869,8 +869,8 @@
         "rank": 6,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 3122,
-        "heatLabel": "3122人在读",
+        "readingCount": 3052,
+        "heatLabel": "3052人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -878,8 +878,8 @@
         "rank": 7,
         "rating": 8.0,
         "praisePct": 80,
-        "readingCount": 372,
-        "heatLabel": "372人在读",
+        "readingCount": 361,
+        "heatLabel": "361人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -887,8 +887,8 @@
         "rank": 8,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2101,
-        "heatLabel": "2101人在读",
+        "readingCount": 2117,
+        "heatLabel": "2117人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -896,8 +896,8 @@
         "rank": 9,
         "rating": 7.8,
         "praisePct": 78,
-        "readingCount": 827,
-        "heatLabel": "827人在读",
+        "readingCount": 824,
+        "heatLabel": "824人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -905,8 +905,8 @@
         "rank": 10,
         "rating": 8.7,
         "praisePct": 86,
-        "readingCount": 432,
-        "heatLabel": "432人在读",
+        "readingCount": 443,
+        "heatLabel": "443人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -914,8 +914,8 @@
         "rank": 11,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1900,
-        "heatLabel": "1900人在读",
+        "readingCount": 1952,
+        "heatLabel": "1952人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -923,15 +923,15 @@
         "rank": 12,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 957,
-        "heatLabel": "957人在读",
+        "readingCount": 979,
+        "heatLabel": "979人在读",
         "sourceTag": "微信读书新书"
       },
       {
         "bookId": "wr_3300243262",
         "rank": 13,
         "rating": 8.7,
-        "praisePct": 86,
+        "praisePct": 87,
         "readingCount": 819,
         "heatLabel": "819人在读",
         "sourceTag": "微信读书新书"
@@ -941,8 +941,8 @@
         "rank": 14,
         "rating": 8.8,
         "praisePct": 88,
-        "readingCount": 375,
-        "heatLabel": "375人在读",
+        "readingCount": 361,
+        "heatLabel": "361人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -950,8 +950,8 @@
         "rank": 15,
         "rating": 7.3,
         "praisePct": 75,
-        "readingCount": 396,
-        "heatLabel": "396人在读",
+        "readingCount": 410,
+        "heatLabel": "410人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -959,8 +959,8 @@
         "rank": 16,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 610,
-        "heatLabel": "610人在读",
+        "readingCount": 629,
+        "heatLabel": "629人在读",
         "sourceTag": "微信读书新书"
       },
       {
@@ -968,8 +968,8 @@
         "rank": 17,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 222,
-        "heatLabel": "222人在读",
+        "readingCount": 212,
+        "heatLabel": "212人在读",
         "sourceTag": "微信读书新书"
       }
     ],
@@ -979,8 +979,8 @@
         "rank": 1,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 9964,
-        "heatLabel": "9964人在读",
+        "readingCount": 9996,
+        "heatLabel": "9996人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -988,8 +988,8 @@
         "rank": 2,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 927,
-        "heatLabel": "927人在读",
+        "readingCount": 943,
+        "heatLabel": "943人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -997,7 +997,7 @@
         "rank": 3,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 40739,
+        "readingCount": 40892,
         "heatLabel": "4.1万人在读",
         "sourceTag": "微信读书总榜"
       },
@@ -1006,8 +1006,8 @@
         "rank": 4,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2603,
-        "heatLabel": "2603人在读",
+        "readingCount": 2632,
+        "heatLabel": "2632人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1015,8 +1015,8 @@
         "rank": 5,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4207,
-        "heatLabel": "4207人在读",
+        "readingCount": 4179,
+        "heatLabel": "4179人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1024,8 +1024,8 @@
         "rank": 6,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1285,
-        "heatLabel": "1285人在读",
+        "readingCount": 1293,
+        "heatLabel": "1293人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1033,8 +1033,8 @@
         "rank": 7,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2994,
-        "heatLabel": "2994人在读",
+        "readingCount": 3084,
+        "heatLabel": "3084人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1042,8 +1042,8 @@
         "rank": 8,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1748,
-        "heatLabel": "1748人在读",
+        "readingCount": 1776,
+        "heatLabel": "1776人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1051,8 +1051,8 @@
         "rank": 9,
         "rating": 9.7,
         "praisePct": 96,
-        "readingCount": 482,
-        "heatLabel": "482人在读",
+        "readingCount": 478,
+        "heatLabel": "478人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1060,8 +1060,8 @@
         "rank": 10,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1451,
-        "heatLabel": "1451人在读",
+        "readingCount": 1467,
+        "heatLabel": "1467人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1069,8 +1069,8 @@
         "rank": 11,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 2478,
-        "heatLabel": "2478人在读",
+        "readingCount": 2527,
+        "heatLabel": "2527人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1078,8 +1078,8 @@
         "rank": 12,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 4532,
-        "heatLabel": "4532人在读",
+        "readingCount": 4563,
+        "heatLabel": "4563人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1087,8 +1087,8 @@
         "rank": 13,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1804,
-        "heatLabel": "1804人在读",
+        "readingCount": 1842,
+        "heatLabel": "1842人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1096,7 +1096,7 @@
         "rank": 14,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 10538,
+        "readingCount": 10797,
         "heatLabel": "1.1万人在读",
         "sourceTag": "微信读书总榜"
       },
@@ -1105,8 +1105,8 @@
         "rank": 15,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 562,
-        "heatLabel": "562人在读",
+        "readingCount": 561,
+        "heatLabel": "561人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1114,8 +1114,8 @@
         "rank": 16,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 241,
-        "heatLabel": "241人在读",
+        "readingCount": 249,
+        "heatLabel": "249人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1123,8 +1123,8 @@
         "rank": 17,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 4701,
-        "heatLabel": "4701人在读",
+        "readingCount": 4748,
+        "heatLabel": "4748人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1132,8 +1132,8 @@
         "rank": 18,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1469,
-        "heatLabel": "1469人在读",
+        "readingCount": 1477,
+        "heatLabel": "1477人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1141,8 +1141,8 @@
         "rank": 19,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 4163,
-        "heatLabel": "4163人在读",
+        "readingCount": 4264,
+        "heatLabel": "4264人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1150,8 +1150,8 @@
         "rank": 20,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1951,
-        "heatLabel": "1951人在读",
+        "readingCount": 1990,
+        "heatLabel": "1990人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1159,8 +1159,8 @@
         "rank": 21,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1731,
-        "heatLabel": "1731人在读",
+        "readingCount": 1732,
+        "heatLabel": "1732人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1168,8 +1168,8 @@
         "rank": 22,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 9429,
-        "heatLabel": "9429人在读",
+        "readingCount": 9392,
+        "heatLabel": "9392人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1177,8 +1177,8 @@
         "rank": 23,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 783,
-        "heatLabel": "783人在读",
+        "readingCount": 799,
+        "heatLabel": "799人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1186,8 +1186,8 @@
         "rank": 24,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3696,
-        "heatLabel": "3696人在读",
+        "readingCount": 3733,
+        "heatLabel": "3733人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1195,8 +1195,8 @@
         "rank": 25,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1365,
-        "heatLabel": "1365人在读",
+        "readingCount": 1342,
+        "heatLabel": "1342人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1204,8 +1204,8 @@
         "rank": 26,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2975,
-        "heatLabel": "2975人在读",
+        "readingCount": 3001,
+        "heatLabel": "3001人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1213,8 +1213,8 @@
         "rank": 27,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3594,
-        "heatLabel": "3594人在读",
+        "readingCount": 3564,
+        "heatLabel": "3564人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1222,8 +1222,8 @@
         "rank": 28,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 344,
-        "heatLabel": "344人在读",
+        "readingCount": 348,
+        "heatLabel": "348人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1231,8 +1231,8 @@
         "rank": 29,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 2809,
-        "heatLabel": "2809人在读",
+        "readingCount": 2810,
+        "heatLabel": "2810人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1240,8 +1240,8 @@
         "rank": 30,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 405,
-        "heatLabel": "405人在读",
+        "readingCount": 424,
+        "heatLabel": "424人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1249,8 +1249,8 @@
         "rank": 31,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 692,
-        "heatLabel": "692人在读",
+        "readingCount": 676,
+        "heatLabel": "676人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1258,8 +1258,8 @@
         "rank": 32,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 3125,
-        "heatLabel": "3125人在读",
+        "readingCount": 3145,
+        "heatLabel": "3145人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1267,8 +1267,8 @@
         "rank": 33,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 1375,
-        "heatLabel": "1375人在读",
+        "readingCount": 1388,
+        "heatLabel": "1388人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1276,8 +1276,8 @@
         "rank": 34,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1012,
-        "heatLabel": "1012人在读",
+        "readingCount": 1011,
+        "heatLabel": "1011人在读",
         "sourceTag": "微信读书总榜"
       },
       {
@@ -1285,51 +1285,87 @@
         "rank": 35,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1171,
-        "heatLabel": "1171人在读",
+        "readingCount": 1131,
+        "heatLabel": "1131人在读",
         "sourceTag": "微信读书总榜"
       }
     ],
     "newrating_publish": [
       {
-        "bookId": "wr_3300032913",
+        "bookId": "wr_3300096028",
         "rank": 1,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 1751,
+        "readingCount": 705,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300221450",
+        "rank": 2,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 175,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300071614",
+        "rank": 3,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 118,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300052164",
+        "rank": 4,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 90,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300032913",
+        "rank": 5,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 1770,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300160265",
-        "rank": 2,
+        "rank": 6,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 309,
+        "readingCount": 312,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300112446",
-        "rank": 3,
+        "rank": 7,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 386,
+        "readingCount": 387,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300119643",
-        "rank": 4,
+        "rank": 8,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 184,
+        "readingCount": 200,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_35681679",
-        "rank": 5,
+        "rank": 9,
         "rating": 9.1,
         "praisePct": 91,
         "readingCount": 152,
@@ -1338,142 +1374,214 @@
       },
       {
         "bookId": "wr_3300103427",
-        "rank": 6,
+        "rank": 10,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 288,
+        "readingCount": 290,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300035882",
-        "rank": 7,
+        "rank": 11,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 424,
+        "readingCount": 410,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_42726129",
-        "rank": 8,
+        "rank": 12,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 424,
+        "readingCount": 418,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_39582060",
-        "rank": 9,
+        "rank": 13,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 225,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300096028",
-        "rank": 10,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 663,
+        "readingCount": 223,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_39127086",
-        "rank": 11,
+        "rank": 14,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 113,
+        "readingCount": 115,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300211650",
-        "rank": 12,
+        "rank": 15,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 118,
+        "readingCount": 119,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300036867",
-        "rank": 13,
+        "rank": 16,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 235,
+        "readingCount": 236,
         "heatLabel": "口碑 94%好评 · ★9.4",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300139121",
-        "rank": 14,
+        "rank": 17,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 613,
+        "readingCount": 596,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300175596",
-        "rank": 15,
+        "rank": 18,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 54,
+        "readingCount": 53,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300199641",
-        "rank": 16,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 678,
-        "heatLabel": "口碑 92%好评 · ★9.2",
+        "rank": 19,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 712,
+        "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_33638775",
-        "rank": 17,
+        "rank": 20,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1417,
+        "readingCount": 1443,
         "heatLabel": "口碑 93%好评 · ★9.3",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300175376",
-        "rank": 18,
+        "rank": 21,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 99,
+        "readingCount": 98,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300226915",
-        "rank": 19,
+        "rank": 22,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 553,
+        "readingCount": 551,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_38505375",
-        "rank": 20,
+        "rank": 23,
         "rating": 9.7,
         "praisePct": 97,
-        "readingCount": 266,
+        "readingCount": 269,
         "heatLabel": "口碑 97%好评 · ★9.7",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300205209",
-        "rank": 21,
+        "rank": 24,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 328,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300242258",
+        "rank": 25,
+        "rating": 9.7,
+        "praisePct": 97,
+        "readingCount": 182,
+        "heatLabel": "口碑 97%好评 · ★9.7",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_23229251",
+        "rank": 26,
+        "rating": 9.2,
+        "praisePct": 92,
+        "readingCount": 211,
+        "heatLabel": "口碑 92%好评 · ★9.2",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300165491",
+        "rank": 27,
+        "rating": 9.3,
+        "praisePct": 93,
+        "readingCount": 192,
+        "heatLabel": "口碑 93%好评 · ★9.3",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300241873",
+        "rank": 28,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 531,
+        "heatLabel": "口碑 91%好评 · ★9.1",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_43741316",
+        "rank": 29,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 8,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_41077542",
+        "rank": 30,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 215,
+        "heatLabel": "口碑 91%好评 · ★9.1",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_27612636",
+        "rank": 31,
+        "rating": 9.3,
+        "praisePct": 93,
+        "readingCount": 104,
+        "heatLabel": "口碑 93%好评 · ★9.3",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300242036",
+        "rank": 32,
+        "rating": 9.4,
+        "praisePct": 94,
+        "readingCount": 181,
+        "heatLabel": "口碑 94%好评 · ★9.4",
+        "sourceTag": "微信读书神作"
+      },
+      {
+        "bookId": "wr_3300177485",
+        "rank": 33,
         "rating": 9.0,
         "praisePct": 90,
         "readingCount": 347,
@@ -1481,310 +1589,202 @@
         "sourceTag": "微信读书神作"
       },
       {
-        "bookId": "wr_3300242258",
-        "rank": 22,
-        "rating": 9.7,
-        "praisePct": 97,
-        "readingCount": 184,
-        "heatLabel": "口碑 97%好评 · ★9.7",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_23229251",
-        "rank": 23,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 215,
-        "heatLabel": "口碑 92%好评 · ★9.2",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300165491",
-        "rank": 24,
-        "rating": 9.3,
-        "praisePct": 93,
-        "readingCount": 189,
-        "heatLabel": "口碑 93%好评 · ★9.3",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300241873",
-        "rank": 25,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 501,
-        "heatLabel": "口碑 92%好评 · ★9.2",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_43741316",
-        "rank": 26,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 10,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_41077542",
-        "rank": 27,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 211,
-        "heatLabel": "口碑 91%好评 · ★9.1",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_27612636",
-        "rank": 28,
-        "rating": 9.3,
-        "praisePct": 93,
-        "readingCount": 107,
-        "heatLabel": "口碑 93%好评 · ★9.3",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300242036",
-        "rank": 29,
-        "rating": 9.4,
-        "praisePct": 94,
-        "readingCount": 186,
-        "heatLabel": "口碑 94%好评 · ★9.4",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300177485",
-        "rank": 30,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 342,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "微信读书神作"
-      },
-      {
         "bookId": "intl_chess_story",
-        "rank": 31,
+        "rank": 34,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 267,
+        "readingCount": 263,
         "heatLabel": "口碑 93%好评 · ★9.3",
         "sourceTag": "微信读书神作"
       },
       {
         "bookId": "wr_3300036031",
-        "rank": 32,
+        "rank": 35,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 313,
+        "readingCount": 318,
         "heatLabel": "口碑 93%好评 · ★9.3",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "intl_little_prince",
-        "rank": 33,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 152,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300168862",
-        "rank": 34,
-        "rating": 9.6,
-        "praisePct": 96,
-        "readingCount": 131,
-        "heatLabel": "口碑 96%好评 · ★9.6",
-        "sourceTag": "微信读书神作"
-      },
-      {
-        "bookId": "wr_3300230602",
-        "rank": 35,
-        "rating": 9.5,
-        "praisePct": 95,
-        "readingCount": 206,
-        "heatLabel": "口碑 95%好评 · ★9.5",
         "sourceTag": "微信读书神作"
       }
     ],
     "newrating_potential_publish": [
       {
-        "bookId": "wr_3300232889",
+        "bookId": "wr_3300156099",
         "rank": 1,
         "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 149,
-        "heatLabel": "口碑 91%好评 · ★9.1",
+        "praisePct": 90,
+        "readingCount": 205,
+        "heatLabel": "口碑 90%好评 · ★9.1",
+        "sourceTag": "神作潜力榜"
+      },
+      {
+        "bookId": "wr_3300245356",
+        "rank": 2,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 278,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "神作潜力榜"
+      },
+      {
+        "bookId": "wr_3300232889",
+        "rank": 3,
+        "rating": 9.2,
+        "praisePct": 92,
+        "readingCount": 164,
+        "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300228145",
-        "rank": 2,
+        "rank": 4,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 342,
+        "readingCount": 341,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300242522",
-        "rank": 3,
+        "rank": 5,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 49,
+        "readingCount": 57,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300208945",
-        "rank": 4,
+        "rank": 6,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 217,
+        "readingCount": 214,
         "heatLabel": "口碑 94%好评 · ★9.4",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "intl_moon_sixpence",
-        "rank": 5,
+        "rank": 7,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 587,
+        "readingCount": 599,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_25960321",
-        "rank": 6,
+        "rank": 8,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 108,
+        "readingCount": 113,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300243952",
-        "rank": 7,
+        "rank": 9,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 957,
+        "readingCount": 979,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300144855",
-        "rank": 8,
+        "rank": 10,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 71,
+        "readingCount": 78,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_784278",
-        "rank": 9,
+        "rank": 11,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 75,
+        "readingCount": 80,
         "heatLabel": "口碑 93%好评 · ★9.3",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300242171",
-        "rank": 10,
+        "rank": 12,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 58,
+        "readingCount": 53,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300245087",
-        "rank": 11,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 207,
-        "heatLabel": "口碑 91%好评 · ★9.1",
+        "rank": 13,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 209,
+        "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_816283",
-        "rank": 12,
+        "rank": 14,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 11,
+        "readingCount": 13,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_674048",
-        "rank": 13,
+        "rank": 15,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2464,
+        "readingCount": 2490,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300230200",
-        "rank": 14,
+        "rank": 16,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 190,
-        "heatLabel": "口碑 91%好评 · ★9.1",
-        "sourceTag": "神作潜力榜"
-      },
-      {
-        "bookId": "wr_3300245356",
-        "rank": 15,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 251,
+        "readingCount": 195,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300120003",
-        "rank": 16,
+        "rank": 17,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 390,
+        "readingCount": 379,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_35990150",
-        "rank": 17,
+        "rank": 18,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 59,
+        "readingCount": 67,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300167301",
-        "rank": 18,
+        "rank": 19,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 140,
+        "readingCount": 150,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300143375",
-        "rank": 19,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 62,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "神作潜力榜"
-      },
-      {
-        "bookId": "wr_3300241823",
         "rank": 20,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 55,
+        "readingCount": 58,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
@@ -1793,134 +1793,134 @@
         "rank": 21,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 72,
+        "readingCount": 70,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
-        "bookId": "wr_24973659",
+        "bookId": "wr_3300241823",
         "rank": 22,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 135,
+        "readingCount": 55,
+        "heatLabel": "口碑 90%好评 · ★9.0",
+        "sourceTag": "神作潜力榜"
+      },
+      {
+        "bookId": "wr_24973659",
+        "rank": 23,
+        "rating": 9.0,
+        "praisePct": 90,
+        "readingCount": 136,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300060235",
-        "rank": 23,
-        "rating": 9.0,
-        "praisePct": 90,
-        "readingCount": 27,
-        "heatLabel": "口碑 90%好评 · ★9.0",
-        "sourceTag": "神作潜力榜"
-      },
-      {
-        "bookId": "wr_3300243754",
         "rank": 24,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 189,
+        "readingCount": 29,
         "heatLabel": "口碑 90%好评 · ★9.0",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "nobel_siddhartha",
         "rank": 25,
-        "rating": 9.3,
+        "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 86,
-        "heatLabel": "口碑 94%好评 · ★9.3",
+        "readingCount": 91,
+        "heatLabel": "口碑 94%好评 · ★9.4",
+        "sourceTag": "神作潜力榜"
+      },
+      {
+        "bookId": "wr_3300243754",
+        "rank": 26,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 194,
+        "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300084899",
-        "rank": 26,
+        "rank": 27,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 23,
+        "readingCount": 22,
         "heatLabel": "口碑 91%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_42835173",
-        "rank": 27,
+        "rank": 28,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 126,
+        "readingCount": 133,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300243460",
-        "rank": 28,
+        "rank": 29,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 360,
+        "readingCount": 397,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300240207",
-        "rank": 29,
-        "rating": 9.4,
-        "praisePct": 94,
-        "readingCount": 44,
-        "heatLabel": "口碑 94%好评 · ★9.4",
+        "rank": 30,
+        "rating": 9.5,
+        "praisePct": 95,
+        "readingCount": 46,
+        "heatLabel": "口碑 95%好评 · ★9.5",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300240048",
-        "rank": 30,
+        "rank": 31,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 36,
+        "readingCount": 40,
         "heatLabel": "口碑 92%好评 · ★9.2",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300207901",
-        "rank": 31,
+        "rank": 32,
         "rating": 9.1,
         "praisePct": 90,
-        "readingCount": 658,
+        "readingCount": 670,
         "heatLabel": "口碑 90%好评 · ★9.1",
         "sourceTag": "神作潜力榜"
       },
       {
+        "bookId": "wr_3300240933",
+        "rank": 33,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 33,
+        "heatLabel": "口碑 91%好评 · ★9.1",
+        "sourceTag": "神作潜力榜"
+      },
+      {
         "bookId": "wr_3300242993",
-        "rank": 32,
+        "rank": 34,
         "rating": 9.6,
         "praisePct": 96,
-        "readingCount": 39,
+        "readingCount": 35,
         "heatLabel": "口碑 96%好评 · ★9.6",
         "sourceTag": "神作潜力榜"
       },
       {
         "bookId": "wr_3300242808",
-        "rank": 33,
-        "rating": 9.2,
-        "praisePct": 92,
-        "readingCount": 43,
-        "heatLabel": "口碑 92%好评 · ★9.2",
-        "sourceTag": "神作潜力榜"
-      },
-      {
-        "bookId": "wr_3300244230",
-        "rank": 34,
+        "rank": 35,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 309,
+        "readingCount": 42,
         "heatLabel": "口碑 91%好评 · ★9.1",
-        "sourceTag": "神作潜力榜"
-      },
-      {
-        "bookId": "wr_3300245054",
-        "rank": 35,
-        "rating": 9.5,
-        "praisePct": 95,
-        "readingCount": 76,
-        "heatLabel": "口碑 95%好评 · ★9.5",
         "sourceTag": "神作潜力榜"
       }
     ],
@@ -1930,7 +1930,7 @@
         "rank": 1,
         "rating": 8.6,
         "praisePct": 86,
-        "readingCount": 10278,
+        "readingCount": 10285,
         "heatLabel": "1.0万人在读",
         "sourceTag": "微信读书精品小说"
       },
@@ -1939,8 +1939,8 @@
         "rank": 2,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 9964,
-        "heatLabel": "9964人在读",
+        "readingCount": 9996,
+        "heatLabel": "9996人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1948,8 +1948,8 @@
         "rank": 3,
         "rating": 8.7,
         "praisePct": 86,
-        "readingCount": 9124,
-        "heatLabel": "9124人在读",
+        "readingCount": 9147,
+        "heatLabel": "9147人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1957,8 +1957,8 @@
         "rank": 4,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 7280,
-        "heatLabel": "7280人在读",
+        "readingCount": 7419,
+        "heatLabel": "7419人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1966,8 +1966,8 @@
         "rank": 5,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 6692,
-        "heatLabel": "6692人在读",
+        "readingCount": 6709,
+        "heatLabel": "6709人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1975,8 +1975,8 @@
         "rank": 6,
         "rating": 8.5,
         "praisePct": 85,
-        "readingCount": 6174,
-        "heatLabel": "6174人在读",
+        "readingCount": 6163,
+        "heatLabel": "6163人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1984,8 +1984,8 @@
         "rank": 7,
         "rating": 8.8,
         "praisePct": 88,
-        "readingCount": 5448,
-        "heatLabel": "5448人在读",
+        "readingCount": 5908,
+        "heatLabel": "5908人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -1993,8 +1993,8 @@
         "rank": 8,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 4876,
-        "heatLabel": "4876人在读",
+        "readingCount": 4861,
+        "heatLabel": "4861人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2002,8 +2002,8 @@
         "rank": 9,
         "rating": 8.6,
         "praisePct": 86,
-        "readingCount": 4419,
-        "heatLabel": "4419人在读",
+        "readingCount": 4492,
+        "heatLabel": "4492人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2011,8 +2011,8 @@
         "rank": 10,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 4272,
-        "heatLabel": "4272人在读",
+        "readingCount": 4285,
+        "heatLabel": "4285人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2020,8 +2020,8 @@
         "rank": 11,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4205,
-        "heatLabel": "4205人在读",
+        "readingCount": 4179,
+        "heatLabel": "4179人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2029,8 +2029,8 @@
         "rank": 12,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4119,
-        "heatLabel": "4119人在读",
+        "readingCount": 4132,
+        "heatLabel": "4132人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2038,8 +2038,8 @@
         "rank": 13,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 4027,
-        "heatLabel": "4027人在读",
+        "readingCount": 4057,
+        "heatLabel": "4057人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2047,8 +2047,8 @@
         "rank": 14,
         "rating": 9.3,
         "praisePct": 94,
-        "readingCount": 3756,
-        "heatLabel": "3756人在读",
+        "readingCount": 3764,
+        "heatLabel": "3764人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2056,8 +2056,8 @@
         "rank": 15,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3696,
-        "heatLabel": "3696人在读",
+        "readingCount": 3733,
+        "heatLabel": "3733人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2065,8 +2065,8 @@
         "rank": 16,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 3594,
-        "heatLabel": "3594人在读",
+        "readingCount": 3564,
+        "heatLabel": "3564人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
@@ -2074,26 +2074,26 @@
         "rank": 17,
         "rating": 7.6,
         "praisePct": 76,
-        "readingCount": 3287,
-        "heatLabel": "3287人在读",
-        "sourceTag": "微信读书精品小说"
-      },
-      {
-        "bookId": "pd_monte_cristo",
-        "rank": 18,
-        "rating": 9.3,
-        "praisePct": 93,
-        "readingCount": 3125,
-        "heatLabel": "3125人在读",
+        "readingCount": 3317,
+        "heatLabel": "3317人在读",
         "sourceTag": "微信读书精品小说"
       },
       {
         "bookId": "wr_3300245568",
-        "rank": 19,
+        "rank": 18,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 3084,
-        "heatLabel": "3084人在读",
+        "readingCount": 3156,
+        "heatLabel": "3156人在读",
+        "sourceTag": "微信读书精品小说"
+      },
+      {
+        "bookId": "pd_monte_cristo",
+        "rank": 19,
+        "rating": 9.3,
+        "praisePct": 93,
+        "readingCount": 3145,
+        "heatLabel": "3145人在读",
         "sourceTag": "微信读书精品小说"
       }
     ],
@@ -2103,8 +2103,8 @@
         "rank": 1,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 5793,
-        "heatLabel": "5793人在读",
+        "readingCount": 5830,
+        "heatLabel": "5830人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2112,8 +2112,8 @@
         "rank": 2,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 4701,
-        "heatLabel": "4701人在读",
+        "readingCount": 4748,
+        "heatLabel": "4748人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2121,8 +2121,8 @@
         "rank": 3,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4207,
-        "heatLabel": "4207人在读",
+        "readingCount": 4179,
+        "heatLabel": "4179人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2130,8 +2130,8 @@
         "rank": 4,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 4119,
-        "heatLabel": "4119人在读",
+        "readingCount": 4132,
+        "heatLabel": "4132人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2139,8 +2139,8 @@
         "rank": 5,
         "rating": 9.3,
         "praisePct": 94,
-        "readingCount": 3756,
-        "heatLabel": "3756人在读",
+        "readingCount": 3764,
+        "heatLabel": "3764人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2148,8 +2148,8 @@
         "rank": 6,
         "rating": 8.7,
         "praisePct": 87,
-        "readingCount": 3379,
-        "heatLabel": "3379人在读",
+        "readingCount": 3416,
+        "heatLabel": "3416人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2157,8 +2157,8 @@
         "rank": 7,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 3125,
-        "heatLabel": "3125人在读",
+        "readingCount": 3145,
+        "heatLabel": "3145人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2166,8 +2166,8 @@
         "rank": 8,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2994,
-        "heatLabel": "2994人在读",
+        "readingCount": 3084,
+        "heatLabel": "3084人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2175,8 +2175,8 @@
         "rank": 9,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2975,
-        "heatLabel": "2975人在读",
+        "readingCount": 3001,
+        "heatLabel": "3001人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2184,8 +2184,8 @@
         "rank": 10,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 2809,
-        "heatLabel": "2809人在读",
+        "readingCount": 2810,
+        "heatLabel": "2810人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2193,8 +2193,8 @@
         "rank": 11,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 2598,
-        "heatLabel": "2598人在读",
+        "readingCount": 2626,
+        "heatLabel": "2626人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2202,8 +2202,8 @@
         "rank": 12,
         "rating": 9.1,
         "praisePct": 91,
-        "readingCount": 2492,
-        "heatLabel": "2492人在读",
+        "readingCount": 2502,
+        "heatLabel": "2502人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2211,8 +2211,8 @@
         "rank": 13,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 2236,
-        "heatLabel": "2236人在读",
+        "readingCount": 2250,
+        "heatLabel": "2250人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2220,26 +2220,26 @@
         "rank": 14,
         "rating": 9.4,
         "praisePct": 94,
-        "readingCount": 2124,
-        "heatLabel": "2124人在读",
-        "sourceTag": "微信读书文学"
-      },
-      {
-        "bookId": "nobel_vegetarian",
-        "rank": 15,
-        "rating": 8.0,
-        "praisePct": 80,
-        "readingCount": 2114,
-        "heatLabel": "2114人在读",
+        "readingCount": 2164,
+        "heatLabel": "2164人在读",
         "sourceTag": "微信读书文学"
       },
       {
         "bookId": "wr_3300240773",
-        "rank": 16,
+        "rank": 15,
         "rating": 9.0,
         "praisePct": 90,
-        "readingCount": 2101,
-        "heatLabel": "2101人在读",
+        "readingCount": 2117,
+        "heatLabel": "2117人在读",
+        "sourceTag": "微信读书文学"
+      },
+      {
+        "bookId": "nobel_vegetarian",
+        "rank": 16,
+        "rating": 8.0,
+        "praisePct": 80,
+        "readingCount": 2105,
+        "heatLabel": "2105人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2247,8 +2247,8 @@
         "rank": 17,
         "rating": 8.9,
         "praisePct": 89,
-        "readingCount": 2068,
-        "heatLabel": "2068人在读",
+        "readingCount": 2100,
+        "heatLabel": "2100人在读",
         "sourceTag": "微信读书文学"
       },
       {
@@ -2256,26 +2256,26 @@
         "rank": 18,
         "rating": 9.2,
         "praisePct": 92,
-        "readingCount": 1951,
-        "heatLabel": "1951人在读",
-        "sourceTag": "微信读书文学"
-      },
-      {
-        "bookId": "pd_sanguo",
-        "rank": 19,
-        "rating": 9.1,
-        "praisePct": 91,
-        "readingCount": 1927,
-        "heatLabel": "1927人在读",
+        "readingCount": 1990,
+        "heatLabel": "1990人在读",
         "sourceTag": "微信读书文学"
       },
       {
         "bookId": "wr_3300239419",
-        "rank": 20,
+        "rank": 19,
         "rating": 9.3,
         "praisePct": 93,
-        "readingCount": 1900,
-        "heatLabel": "1900人在读",
+        "readingCount": 1952,
+        "heatLabel": "1952人在读",
+        "sourceTag": "微信读书文学"
+      },
+      {
+        "bookId": "pd_sanguo",
+        "rank": 20,
+        "rating": 9.1,
+        "praisePct": 91,
+        "readingCount": 1942,
+        "heatLabel": "1942人在读",
         "sourceTag": "微信读书文学"
       }
     ]
